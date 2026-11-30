@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Los snacks de mi peque · Pekekit</title>
-<meta name="description" content="Ideas de loncheras saludables y ricas para tu hijo con lo que tienes en casa. Elige edad, dulce o salado, tiempo e ingredientes y recibe 3 alternativas.">
+<meta name="description" content="Una herramienta de Pablo Saul. Ideas de loncheras saludables y ricas para tu hijo con lo que tienes en casa. Elige edad, dulce o salado, tiempo e ingredientes y recibe 3 alternativas.">
 <meta name="theme-color" content="#FFF6EA">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍱</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -127,6 +127,7 @@ header{padding:18px 0 8px}
 .nav i:empty{display:none}
 footer{font-size:12.5px;color:var(--soft);text-align:center;padding:10px 0 30px}
 footer p{margin:6px 0}
+footer a{color:var(--ink)}
 #toast{white-space:nowrap;position:fixed;left:50%;bottom:calc(90px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:99px;font-weight:800;font-size:14px;opacity:0;transition:.25s;z-index:20;pointer-events:none}
 #toast.show{opacity:1;transform:translate(-50%,0)}
 @media (min-width:700px){.hero{padding:30px 30px 26px}.hero .deco{font-size:120px}}
@@ -138,7 +139,7 @@ footer p{margin:6px 0}
   <header>
     <div class="brand">
       <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="18" width="52" height="38" rx="12" fill="#FF6B4A"/><path d="M22 18v-4a10 10 0 0 1 20 0v4" fill="none" stroke="#2A2238" stroke-width="5" stroke-linecap="round"/><rect x="6" y="30" width="52" height="5" fill="#FFC533"/><circle cx="24" cy="43" r="3" fill="#2A2238"/><circle cx="40" cy="43" r="3" fill="#2A2238"/><path d="M27 49q5 4 10 0" fill="none" stroke="#2A2238" stroke-width="3" stroke-linecap="round"/></svg>
-      Pekekit <small>herramientas para papás y mamás</small>
+      Pekekit <small>una herramienta de Pablo Saul</small>
     </div>
   </header>
 </div>
@@ -218,6 +219,7 @@ footer p{margin:6px 0}
 
 <footer>
   <p><b>Pekekit</b> · Los snacks de mi peque</p>
+  <p>Una herramienta de <a href="https://pablosaul.com" target="_blank" rel="noopener"><b>Pablo Saul</b></a> · <a href="https://www.instagram.com/pablosaul.am/" target="_blank" rel="noopener">@pablosaul.am</a></p>
   <p>Recetas e información nutricional referenciales. No reemplazan la indicación de un pediatra o nutricionista.</p>
 </footer>
 </main>
@@ -989,7 +991,7 @@ function bindCard(node, c, edad, falta){
   }));
 }
 function compartir(c, edad){
-  const t = `🍱 *${c.name}* (para ${edad.l})\n\n*Ingredientes:*\n${listaIngredientes(c,edad).map(x=>'• '+x.txt).join('\n')}\n\n*Preparación:*\n${c.steps.map((s,i)=>(i+1)+'. '+s).join('\n')}\n\n${CONSERVA[c.c].ic} ${CONSERVA[c.c].t}\n\nIdea de *Los snacks de mi peque* · Pekekit`;
+  const t = `🍱 *${c.name}* (para ${edad.l})\n\n*Ingredientes:*\n${listaIngredientes(c,edad).map(x=>'• '+x.txt).join('\n')}\n\n*Preparación:*\n${c.steps.map((s,i)=>(i+1)+'. '+s).join('\n')}\n\n${CONSERVA[c.c].ic} ${CONSERVA[c.c].t}\n\nIdea de *Los snacks de mi peque* · Pekekit, una herramienta de Pablo Saul\npablosaul.github.io/pekekit`;
   window.open('https://wa.me/?text='+encodeURIComponent(t), '_blank');
 }
 
@@ -1035,7 +1037,7 @@ function renderLista(){
   });
 }
 $('#lista-wa').addEventListener('click', () => {
-  const t = `🛒 *Lista para la lonchera*\n${S.lista.filter(x=>!x.ok).map(x=>'• '+x.t).join('\n')}\n\nLos snacks de mi peque · Pekekit`;
+  const t = `🛒 *Lista para la lonchera*\n${S.lista.filter(x=>!x.ok).map(x=>'• '+x.t).join('\n')}\n\nLos snacks de mi peque · Pekekit, una herramienta de Pablo Saul\npablosaul.github.io/pekekit`;
   window.open('https://wa.me/?text='+encodeURIComponent(t), '_blank');
 });
 $('#lista-borrar').addEventListener('click', () => { S.lista = S.lista.filter(x=>!x.ok); store.set('lista', S.lista); renderLista(); renderNav(); });

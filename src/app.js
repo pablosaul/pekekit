@@ -169,7 +169,7 @@ function bindCard(node, c, edad, falta){
   }));
 }
 function compartir(c, edad){
-  const t = `🍱 *${c.name}* (para ${edad.l})\n\n*Ingredientes:*\n${listaIngredientes(c,edad).map(x=>'• '+x.txt).join('\n')}\n\n*Preparación:*\n${c.steps.map((s,i)=>(i+1)+'. '+s).join('\n')}\n\n${CONSERVA[c.c].ic} ${CONSERVA[c.c].t}\n\nIdea de *Los snacks de mi peque* · Pekekit`;
+  const t = `🍱 *${c.name}* (para ${edad.l})\n\n*Ingredientes:*\n${listaIngredientes(c,edad).map(x=>'• '+x.txt).join('\n')}\n\n*Preparación:*\n${c.steps.map((s,i)=>(i+1)+'. '+s).join('\n')}\n\n${CONSERVA[c.c].ic} ${CONSERVA[c.c].t}\n\nIdea de *Los snacks de mi peque* · Pekekit, una herramienta de Pablo Saul\npablosaul.github.io/pekekit`;
   window.open('https://wa.me/?text='+encodeURIComponent(t), '_blank');
 }
 
@@ -215,7 +215,7 @@ function renderLista(){
   });
 }
 $('#lista-wa').addEventListener('click', () => {
-  const t = `🛒 *Lista para la lonchera*\n${S.lista.filter(x=>!x.ok).map(x=>'• '+x.t).join('\n')}\n\nLos snacks de mi peque · Pekekit`;
+  const t = `🛒 *Lista para la lonchera*\n${S.lista.filter(x=>!x.ok).map(x=>'• '+x.t).join('\n')}\n\nLos snacks de mi peque · Pekekit, una herramienta de Pablo Saul\npablosaul.github.io/pekekit`;
   window.open('https://wa.me/?text='+encodeURIComponent(t), '_blank');
 });
 $('#lista-borrar').addEventListener('click', () => { S.lista = S.lista.filter(x=>!x.ok); store.set('lista', S.lista); renderLista(); renderNav(); });
