@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Los snacks de mi peque · Pekekit</title>
+<meta name="description" content="Ideas de loncheras saludables y ricas para tu hijo con lo que tienes en casa. Elige edad, dulce o salado, tiempo e ingredientes y recibe 3 alternativas.">
+<meta name="theme-color" content="#FFF6EA">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍱</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF6EA;--ink:#2A2238;--soft:#6B6377;--line:#F0E1CC;--card:#fff;--coral:#FF6B4A;--coral2:#FFE3DA;--green:#23A26A;--green2:#DDF4E8;--yellow:#FFC533;--yellow2:#FFF1C7;--lila:#7C6CF0;--lila2:#ECE9FF;--blue2:#E3F1FF;
+  --r:18px;--sh:0 2px 0 rgba(42,34,56,.06),0 8px 24px -12px rgba(42,34,56,.18);
+  --fd:'Baloo 2',ui-rounded,'Arial Rounded MT Bold',system-ui,sans-serif;--fb:'Nunito',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);font-size:16px;line-height:1.45;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+/* Header */
+header{padding:18px 0 8px}
+.brand{display:flex;align-items:center;gap:8px;font-family:var(--fd);font-weight:800;font-size:18px;letter-spacing:.2px}
+.brand small{font-family:var(--fb);font-weight:700;font-size:12px;color:var(--soft);background:#fff;border:1px solid var(--line);border-radius:99px;padding:2px 8px}
+.hero{position:relative;margin-top:14px;background:var(--coral);color:#fff;border-radius:26px;padding:22px 20px 20px;overflow:hidden}
+.hero h1{font-family:var(--fd);font-weight:800;font-size:clamp(30px,8.5vw,44px);line-height:1;margin:22px 0 8px;max-width:11ch}
+.hero p{margin:0;font-weight:600;max-width:30ch;opacity:.95}
+.hero .deco{position:absolute;right:-14px;top:-10px;font-size:84px;transform:rotate(14deg);opacity:.95;filter:drop-shadow(0 6px 0 rgba(0,0,0,.08))}
+.hero h1,.hero p{position:relative;z-index:1}
+.stats{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.stats span{background:rgba(255,255,255,.2);border-radius:99px;padding:4px 10px;font-size:13px;font-weight:700}
+/* Steps */
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:14px 0;box-shadow:var(--sh)}
+.step h2{display:flex;align-items:center;gap:10px;font-family:var(--fd);font-size:21px;line-height:1.15;margin:0 0 4px}
+.step h2 .n{flex:0 0 30px;height:30px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;font-size:16px}
+.step .hint{margin:0 0 12px;color:var(--soft);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:8px 13px;font-weight:700;font-size:14px;transition:transform .12s, background .12s}
+.chip:active{transform:scale(.96)}
+.chip.big{padding:11px 16px;font-size:15px}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip.ing.on{background:var(--green);border-color:var(--green)}
+.chip.alg.on{background:var(--coral);border-color:var(--coral)}
+.chip .em{margin-right:5px}
+.tools{display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+.search{flex:1 1 180px;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--bg)}
+.mini{border:none;background:var(--lila2);color:var(--lila);font-weight:800;font-size:12.5px;border-radius:99px;padding:6px 11px}
+.cat{border-top:1px dashed var(--line);padding:12px 0 4px}
+.cat-head{display:flex;align-items:center;gap:8px;font-weight:800;margin-bottom:8px}
+.cat-head span:first-child{flex:1}
+.cat-n{color:var(--green);font-size:13px}
+.ing-total{font-size:13px;font-weight:800;color:var(--green)}
+.note{background:var(--yellow2);border-radius:12px;padding:10px 12px;font-size:13.5px;margin-top:12px}
+.otros{width:100%;margin-top:12px}
+/* CTA */
+.cta{position:sticky;bottom:calc(70px + env(safe-area-inset-bottom));z-index:5;padding:10px 0 4px;background:linear-gradient(transparent,var(--bg) 35%)}
+.btn{width:100%;border:none;border-radius:18px;padding:15px 18px;background:var(--ink);color:#fff;font-family:var(--fd);font-weight:800;font-size:20px;box-shadow:0 5px 0 #000}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #000}
+.btn small{display:block;font-family:var(--fb);font-weight:700;font-size:12.5px;opacity:.75;margin-top:-2px}
+.btn2{width:100%;border:2px solid var(--ink);border-radius:16px;padding:12px;background:#fff;font-weight:800;font-size:16px;margin:6px 0 18px}
+/* Resultados */
+#res-wrap{display:none;scroll-margin-top:10px}
+#res-wrap.show{display:block}
+.res-h{font-family:var(--fd);font-size:26px;margin:22px 0 2px}
+#res-info{color:var(--soft);font-size:14px;margin:0 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;margin:14px 0;overflow:hidden;box-shadow:var(--sh)}
+.card-top{display:flex;gap:12px;align-items:center;padding:16px;background:var(--tc);color:#fff}
+.card-emoji{flex:0 0 56px;height:56px;border-radius:16px;background:rgba(255,255,255,.95);display:grid;place-items:center;font-size:32px}
+.card-kind{font-size:12.5px;font-weight:800;opacity:.92;text-transform:uppercase;letter-spacing:.4px}
+.card h3{font-family:var(--fd);font-size:22px;line-height:1.1;margin:2px 0 3px}
+.card-eq{font-size:13px;font-weight:700;opacity:.95}
+.falta{background:var(--yellow2);padding:10px 16px;font-size:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.card-body{padding:6px 16px 4px}
+.porcion{background:var(--lila2);border-radius:12px;padding:8px 12px;font-size:14px;margin:10px 0 2px}
+.card h4{font-family:var(--fd);font-size:17px;margin:14px 0 4px}
+.ings{list-style:none;padding:0;margin:0}
+.ings li{padding:5px 0 5px 26px;position:relative;border-bottom:1px solid #F6EEE2;font-size:15px}
+.ings li:before{content:'✓';position:absolute;left:4px;color:var(--green);font-weight:900}
+.ings li.no:before{content:'＋';color:#C68A00}
+.ings li.basic{color:var(--soft);font-size:13px;border:none}
+.ings li.basic:before{content:'·';color:var(--soft)}
+.pasos{padding-left:0;margin:0;list-style:none;counter-reset:p}
+.pasos li{counter-increment:p;position:relative;padding:6px 0 6px 34px;font-size:15px}
+.pasos li:before{content:counter(p);position:absolute;left:0;top:6px;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;font-weight:800;display:grid;place-items:center}
+.tip{background:var(--blue2);border-radius:12px;padding:9px 12px;font-size:14px}
+.seguro{background:var(--coral2);border-radius:12px;padding:10px 12px;font-size:14px;margin:10px 0}
+.cons{border-radius:14px;padding:11px 13px;margin:12px 0;background:var(--green2)}
+.cons-G{background:var(--blue2)}.cons-T{background:var(--coral2)}.cons-F{background:var(--yellow2)}
+.cons-h{font-weight:800}
+.cons p{margin:4px 0 0;font-size:14px}
+.nutri{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.nutri div{background:var(--bg);border-radius:12px;padding:8px;text-align:center}
+.nutri b{display:block;font-family:var(--fd);font-size:20px;line-height:1.1}
+.nutri span{font-size:12px;color:var(--soft);font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tags span{font-size:12.5px;font-weight:800;background:var(--green2);color:#16794D;border-radius:99px;padding:3px 9px}
+.aprox{font-size:12px;color:var(--soft);margin:6px 0 10px}
+.card-act{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.card-act button{border:none;background:#fff;padding:13px 4px;font-weight:800;font-size:14px}
+.card-act button+button{border-left:1px solid var(--line)}
+.card-act button.on{color:var(--coral)}
+.vacio{background:#fff;border:2px dashed var(--line);border-radius:18px;padding:22px;text-align:center;color:var(--soft);font-weight:700;margin:14px 0}
+/* Vistas */
+.view{display:none}.view.show{display:block}
+.vh{font-family:var(--fd);font-size:30px;margin:20px 0 4px}
+.fav{background:#fff;border:1px solid var(--line);border-radius:16px;margin:10px 0;padding:0 12px}
+.fav summary{padding:13px 0;font-weight:800;cursor:pointer;list-style:none;display:flex;gap:8px;align-items:center}
+.fav summary small{margin-left:auto;color:var(--soft);font-weight:700}
+.li{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;margin:8px 0}
+.li input{width:22px;height:22px;accent-color:var(--green)}
+.li span{flex:1;font-weight:700}
+.li small{display:block;font-weight:600;color:var(--soft);font-size:12px}
+.li.ok span{text-decoration:line-through;opacity:.5}
+.li .x{border:none;background:none;font-size:16px;color:var(--soft)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.row2 button{border:2px solid var(--ink);background:#fff;border-radius:14px;padding:11px;font-weight:800}
+.row2 button:first-child{background:var(--green);border-color:var(--green);color:#fff}
+/* Nav inferior */
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:10;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom)}
+.nav div{display:grid;grid-template-columns:repeat(3,1fr);width:100%;max-width:640px}
+.nav button{border:none;background:none;padding:9px 4px 10px;font-weight:800;font-size:12.5px;color:var(--soft);position:relative}
+.nav button b{display:block;font-size:22px;line-height:1.1}
+.nav button.on{color:var(--ink)}
+.nav button.on b{transform:translateY(-1px)}
+.nav i{position:absolute;top:5px;left:calc(50% + 8px);font-style:normal;background:var(--coral);color:#fff;font-size:11px;border-radius:99px;padding:0 6px;min-width:18px}
+.nav i:empty{display:none}
+footer{font-size:12.5px;color:var(--soft);text-align:center;padding:10px 0 30px}
+footer p{margin:6px 0}
+#toast{white-space:nowrap;position:fixed;left:50%;bottom:calc(90px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:99px;font-weight:800;font-size:14px;opacity:0;transition:.25s;z-index:20;pointer-events:none}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media (min-width:700px){.hero{padding:30px 30px 26px}.hero .deco{font-size:120px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="18" width="52" height="38" rx="12" fill="#FF6B4A"/><path d="M22 18v-4a10 10 0 0 1 20 0v4" fill="none" stroke="#2A2238" stroke-width="5" stroke-linecap="round"/><rect x="6" y="30" width="52" height="5" fill="#FFC533"/><circle cx="24" cy="43" r="3" fill="#2A2238"/><circle cx="40" cy="43" r="3" fill="#2A2238"/><path d="M27 49q5 4 10 0" fill="none" stroke="#2A2238" stroke-width="3" stroke-linecap="round"/></svg>
+      Pekekit <small>herramientas para papás y mamás</small>
+    </div>
+  </header>
+</div>
+
+<main class="wrap">
+<section id="v-ideas" class="view show">
+  <div class="hero">
+    <h1>Los snacks de mi peque</h1>
+    <p>Dinos qué tienes en casa y te damos 3 ideas sanas y ricas para su lonchera.</p>
+    <div class="stats"><span><b id="stat-combos"></b> combinaciones</span><span><b id="stat-recetas"></b> recetas base</span><span><b id="stat-ings"></b> ingredientes peruanos</span></div>
+    <div class="deco" aria-hidden="true">🍱</div>
+  </div>
+
+  <div class="step">
+    <h2><span class="n">1</span>¿Cuántos años tiene?</h2>
+    <p class="hint">Ajustamos la porción y los cortes seguros a su edad.</p>
+    <div class="chips" id="f-edad"></div>
+  </div>
+  <div class="step">
+    <h2><span class="n">2</span>¿Dulce o salado?</h2>
+    <div class="chips" id="f-tipo"></div>
+  </div>
+  <div class="step">
+    <h2><span class="n">3</span>¿Cuánto tiempo tienes?</h2>
+    <p class="hint">“La noche anterior” incluye recetas de horno, que reposan o se adelantan.</p>
+    <div class="chips" id="f-tiempo"></div>
+  </div>
+  <div class="step">
+    <h2><span class="n">4</span>¿Dónde lo vas a preparar?</h2>
+    <p class="hint">Marca lo que tienes. Si no marcas nada, solo verás opciones sin cocinar.</p>
+    <div class="chips" id="f-eq"></div>
+  </div>
+  <div class="step">
+    <h2><span class="n">5</span>¿Qué tienes en casa?</h2>
+    <p class="hint">Marca lo que hay en tu cocina. Si no marcas nada, te mostramos de todo y te decimos qué comprar.</p>
+    <div class="tools">
+      <input id="ing-buscar" class="search" type="search" placeholder="Buscar ingrediente…" aria-label="Buscar ingrediente">
+      <button type="button" class="mini" id="ing-tipico">+ Lo típico de casa</button>
+      <button type="button" class="mini" id="ing-limpiar">Limpiar</button>
+      <span class="ing-total" id="ing-total"></span>
+    </div>
+    <div id="f-ings"></div>
+    <div class="note">🧂 Damos por hecho que tienes lo básico: sal, aceite, agua, canela, vainilla, orégano, pimienta y polvo de hornear.</div>
+  </div>
+  <div class="step">
+    <h2><span class="n">6</span>¿Alguna alergia o algo que no come?</h2>
+    <p class="hint">Marca las 20 alergias más comunes y quitamos toda receta que las tenga.</p>
+    <div class="chips" id="f-alg"></div>
+    <input id="f-otros" class="search otros" type="text" placeholder="Otros: ej. durazno, palta, cebolla" aria-label="Otras alergias o ingredientes que no come">
+    <div class="note">⚠️ Si tu peque tiene una alergia diagnosticada, revisa también las etiquetas de cada producto (trazas) y sigue las indicaciones de su pediatra.</div>
+  </div>
+
+  <div class="cta">
+    <button class="btn" id="btn-ver">Ver 3 ideas 🍱<small id="cta-n"></small></button>
+  </div>
+
+  <div id="res-wrap">
+    <h2 class="res-h">Tus 3 ideas de hoy</h2>
+    <p id="res-info"></p>
+    <div id="resultados"></div>
+    <button class="btn2" id="btn-otras">🔄 Dame otras 3</button>
+  </div>
+</section>
+
+<section id="v-favs" class="view">
+  <h2 class="vh">❤️ Sus favoritas</h2>
+  <p class="hint">Las recetas que guardaste, listas para repetir.</p>
+  <div id="favs"></div>
+</section>
+
+<section id="v-lista" class="view">
+  <h2 class="vh">🛒 Lista de compras</h2>
+  <p class="hint">Lo que te falta para las recetas que elegiste.</p>
+  <div class="row2"><button id="lista-wa">💬 Enviar por WhatsApp</button><button id="lista-borrar">Quitar lo comprado</button></div>
+  <div id="lista"></div>
+</section>
+
+<footer>
+  <p><b>Pekekit</b> · Los snacks de mi peque</p>
+  <p>Recetas e información nutricional referenciales. No reemplazan la indicación de un pediatra o nutricionista.</p>
+</footer>
+</main>
+
+<nav class="nav" aria-label="Secciones"><div>
+  <button class="on" data-v="v-ideas"><b>🍱</b>Ideas</button>
+  <button data-v="v-favs"><b>❤️</b>Favoritas<i id="n-favs"></i></button>
+  <button data-v="v-lista"><b>🛒</b>Lista<i id="n-lista"></i></button>
+</div></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* =========================================================
+   PequeKit · Los snacks de mi peque — base de datos
+   Ingredientes de Perú, 20 alérgenos y recetas base con variantes.
+   Nutrición aproximada por unidad indicada (k=kcal, p=proteína g, f=fibra g).
+   ========================================================= */
+
+const ALERGENOS = [
+  ['gluten','Gluten (trigo, avena)'],['leche','Proteína de leche'],['lactosa','Lactosa'],['huevo','Huevo'],
+  ['mani','Maní'],['frutos_secos','Frutos secos (nueces, almendras)'],['soya','Soya'],['pescado','Pescado'],
+  ['crustaceos','Crustáceos'],['moluscos','Moluscos'],['sesamo','Ajonjolí (sésamo)'],['apio','Apio'],
+  ['mostaza','Mostaza'],['sulfitos','Sulfitos (pasas, deshidratados)'],['tarwi','Tarwi / chocho (altramuz)'],['maiz','Maíz'],
+  ['kiwi','Kiwi'],['fresa','Fresa'],['cacao','Cacao / chocolate'],['coco','Coco']
+];
+
+const CATEGORIAS = [
+  ['fru','Frutas'],['ver','Verduras y tubérculos'],['lac','Lácteos y huevo'],
+  ['cer','Panes, cereales y granos'],['pro','Proteínas'],['sem','Semillas y frutos secos'],['des','Despensa']
+];
+
+/* Lo que asumimos que hay en cualquier cocina */
+const BASICOS = ['sal','aceite','agua','canela','vainilla','orégano','polvo de hornear','pimienta'];
+
+/* id: {n nombre, pl plural, c categoría, u unidad, k,p,f, a alérgenos, e emoji,
+        ch riesgo de atragantamiento <6 años, pe perecible, sg azúcar añadida, w entero, mn mínimo} */
+const ING = {
+  // Frutas
+  platano:{n:'plátano de seda',pl:'plátanos de seda',c:'fru',u:'unidad',k:105,p:1.3,f:3.1,e:'🍌'},
+  manzana:{n:'manzana',c:'fru',u:'unidad',k:95,p:0.5,f:4.4,e:'🍎'},
+  pera:{n:'pera',c:'fru',u:'unidad',k:100,p:0.6,f:5.5,e:'🍐'},
+  fresa:{n:'fresa',c:'fru',u:'unidad',k:4,p:0.1,f:0.2,a:['fresa'],e:'🍓'},
+  mango:{n:'mango',c:'fru',u:'unidad',k:200,p:2.8,f:5.4,e:'🥭'},
+  papaya:{n:'papaya',c:'fru',u:'taza',k:62,p:0.7,f:2.5,e:'🧡'},
+  pina:{n:'piña',c:'fru',u:'taza',k:82,p:0.9,f:2.3,e:'🍍'},
+  uva:{n:'uva',c:'fru',u:'taza',k:104,p:1.1,f:1.4,ch:'córtalas en cuartos',e:'🍇'},
+  mandarina:{n:'mandarina',c:'fru',u:'unidad',k:47,p:0.7,f:1.6,e:'🍊'},
+  naranja:{n:'naranja',c:'fru',u:'unidad',k:62,p:1.2,f:3.1,e:'🍊'},
+  aguaymanto:{n:'aguaymanto',c:'fru',u:'unidad',k:3,p:0.1,f:0.1,ch:'córtalos por la mitad',e:'🟠'},
+  arandano:{n:'arándanos',c:'fru',u:'taza',k:84,p:1.1,f:3.6,ch:'aplástalos un poco o córtalos en mitades',e:'🫐'},
+  granadilla:{n:'granadilla',c:'fru',u:'unidad',k:40,p:1,f:4,w:1,e:'🟡'},
+  kiwi:{n:'kiwi',c:'fru',u:'unidad',k:42,p:0.8,f:2.1,a:['kiwi'],e:'🥝'},
+  durazno:{n:'durazno',c:'fru',u:'unidad',k:59,p:1.4,f:2.3,e:'🍑'},
+  melon:{n:'melón',c:'fru',u:'taza',k:54,p:1.3,f:1.4,e:'🍈'},
+  sandia:{n:'sandía',c:'fru',u:'taza',k:46,p:0.9,f:0.6,e:'🍉'},
+  palta:{n:'palta',c:'fru',u:'unidad',k:240,p:3,f:10,pe:1,e:'🥑'},
+  limon:{n:'limón',pl:'limones',c:'fru',u:'unidad',k:10,p:0.2,f:0.1,e:'🍋'},
+  pasas:{n:'pasas',c:'fru',u:'cda',k:30,p:0.3,f:0.4,a:['sulfitos'],sg:0,ch:'pícalas',e:'🟤'},
+  coco:{n:'coco rallado',c:'fru',u:'cda',k:33,p:0.3,f:0.8,a:['coco'],e:'🥥'},
+  platano_isla:{n:'plátano de isla',pl:'plátanos de isla',c:'fru',u:'unidad',k:180,p:1.8,f:2.8,e:'🍌'},
+  // Verduras y tubérculos
+  zanahoria:{n:'zanahoria',c:'ver',u:'unidad',k:25,p:0.6,f:1.7,ch:'si va cruda, rállala o córtala en tiras muy finas',e:'🥕'},
+  pepino:{n:'pepino',c:'ver',u:'unidad',k:45,p:2,f:1.5,e:'🥒'},
+  tomate:{n:'tomate',c:'ver',u:'unidad',k:22,p:1.1,f:1.5,e:'🍅'},
+  cherry:{n:'tomate cherry',pl:'tomates cherry',c:'ver',u:'unidad',k:3,p:0.15,f:0.2,ch:'córtalos en cuartos',e:'🍅'},
+  choclo:{n:'choclo',c:'ver',u:'unidad',k:180,p:5.5,f:4.5,a:['maiz'],e:'🌽'},
+  camote:{n:'camote',c:'ver',u:'unidad',k:112,p:2,f:3.9,e:'🍠'},
+  papa:{n:'papa',c:'ver',u:'unidad',k:130,p:3,f:2.5,e:'🥔'},
+  zapallo:{n:'zapallo',c:'ver',u:'taza',k:40,p:1.2,f:1.5,e:'🎃'},
+  zapallito:{n:'zapallito italiano',pl:'zapallitos italianos',c:'ver',u:'unidad',k:33,p:2.4,f:2,e:'🥒'},
+  brocoli:{n:'brócoli',c:'ver',u:'taza',k:31,p:2.5,f:2.4,e:'🥦'},
+  espinaca:{n:'espinaca',c:'ver',u:'taza',k:7,p:0.9,f:0.7,e:'🥬'},
+  lechuga:{n:'lechuga',c:'ver',u:'hoja',w:1,k:2,p:0.1,f:0.2,e:'🥬'},
+  pimiento:{n:'pimiento',c:'ver',u:'unidad',k:30,p:1,f:2,e:'🫑'},
+  cebolla:{n:'cebolla (china o roja)',pl:'cebollas',c:'ver',u:'unidad',k:44,p:1.2,f:1.9,e:'🧅'},
+  apio:{n:'apio',c:'ver',u:'rama',k:6,p:0.3,f:0.6,a:['apio'],ch:'córtalo en tiras finas',e:'🥬'},
+  betarraga:{n:'betarraga',c:'ver',u:'unidad',k:35,p:1.3,f:2.3,e:'🟣'},
+  arveja:{n:'arvejitas',c:'ver',u:'taza',k:117,p:8,f:7.4,e:'🟢'},
+  yuca:{n:'yuca',c:'ver',u:'trozo',k:160,p:1.4,f:1.8,e:'🤎'},
+  // Lácteos y huevo
+  leche:{n:'leche',c:'lac',u:'taza',k:140,p:8,f:0,a:['leche','lactosa'],pe:1,e:'🥛'},
+  yogurt:{n:'yogurt natural',c:'lac',u:'taza',k:150,p:8.5,f:0,a:['leche','lactosa'],pe:1,e:'🥣'},
+  yogurt_g:{n:'yogurt griego natural',c:'lac',u:'taza',k:190,p:20,f:0,a:['leche','lactosa'],pe:1,e:'🥣'},
+  queso:{n:'queso fresco',c:'lac',u:'tajada',k:80,p:5.5,f:0,a:['leche','lactosa'],pe:1,e:'🧀'},
+  queso_m:{n:'queso edam o mozzarella',c:'lac',u:'tajada',k:70,p:5,f:0,a:['leche','lactosa'],pe:1,e:'🧀'},
+  mantequilla:{n:'mantequilla',c:'lac',u:'cdta',k:34,p:0,f:0,a:['leche','lactosa'],e:'🧈'},
+  huevo:{n:'huevo',c:'lac',u:'unidad',k:72,p:6.3,f:0,a:['huevo'],w:1,e:'🥚'},
+  // Panes, cereales y granos
+  pan_molde:{n:'pan de molde integral',c:'cer',u:'tajada',k:70,p:3.5,f:1.9,a:['gluten'],w:1,mn:2,e:'🍞'},
+  pan_frances:{n:'pan francés',pl:'panes franceses',c:'cer',u:'unidad',k:120,p:4,f:1,a:['gluten'],w:1,e:'🥖'},
+  tortilla:{n:'tortilla de trigo integral',pl:'tortillas de trigo integral',c:'cer',u:'unidad',k:140,p:3.7,f:1.5,a:['gluten'],w:1,e:'🫓'},
+  tostada:{n:'tostada integral',pl:'tostadas integrales',c:'cer',u:'unidad',k:35,p:1.2,f:0.8,a:['gluten'],w:1,e:'🍞'},
+  galleta_soda:{n:'galleta de soda',pl:'galletas de soda',c:'cer',u:'unidad',k:22,p:0.5,f:0.1,a:['gluten'],w:1,e:'🍘'},
+  avena:{n:'avena',c:'cer',u:'cda',k:37,p:1.3,f:1,a:['gluten'],e:'🌾'},
+  harina:{n:'harina integral',c:'cer',u:'taza',k:408,p:16,f:12,a:['gluten'],e:'🌾'},
+  quinua:{n:'quinua cocida',c:'cer',u:'taza',k:222,p:8,f:5,e:'🍚'},
+  kiwicha:{n:'kiwicha pop',c:'cer',u:'cda',k:15,p:0.5,f:0.3,e:'✨'},
+  arroz:{n:'arroz cocido',c:'cer',u:'taza',k:205,p:4.3,f:0.6,e:'🍚'},
+  cancha:{n:'cancha serrana tostada',c:'cer',u:'puñado',k:130,p:3,f:3,a:['maiz'],ch:'no la des a menores de 6 años',e:'🌽'},
+  maiz_pop:{n:'maíz para canchita (pop)',c:'cer',u:'cda',k:45,p:1.5,f:1.7,a:['maiz'],ch:'no la des a menores de 6 años',e:'🍿'},
+  // Proteínas
+  pollo:{n:'pechuga de pollo',c:'pro',u:'taza',k:230,p:43,f:0,pe:1,e:'🍗'},
+  pavita:{n:'jamón de pavita',c:'pro',u:'tajada',k:30,p:4.5,f:0,a:['soya'],pe:1,e:'🥓'},
+  atun:{n:'atún en agua',c:'pro',u:'lata',k:130,p:28,f:0,a:['pescado'],pe:1,e:'🐟'},
+  garbanzo:{n:'garbanzos cocidos',c:'pro',u:'taza',k:270,p:14.5,f:12.5,ch:'aplástalos un poco',e:'🫘'},
+  tarwi:{n:'tarwi (chocho) desamargado',c:'pro',u:'taza',k:200,p:25,f:10,a:['tarwi'],e:'🫘'},
+  // Semillas y frutos secos
+  mani:{n:'maní tostado sin sal',c:'sem',u:'cda',k:52,p:2.4,f:0.8,a:['mani'],ch:'no lo des entero a menores de 6 años',e:'🥜'},
+  mani_crema:{n:'mantequilla de maní',c:'sem',u:'cda',k:95,p:4,f:1,a:['mani'],e:'🥜'},
+  almendras:{n:'almendras',c:'sem',u:'cda',k:52,p:1.9,f:1.1,a:['frutos_secos'],ch:'pícalas finito',e:'🌰'},
+  nueces:{n:'nueces o pecanas',c:'sem',u:'cda',k:46,p:1.1,f:0.5,a:['frutos_secos'],ch:'pícalas finito',e:'🌰'},
+  chia:{n:'chía',c:'sem',u:'cda',k:58,p:2,f:4,e:'⚫'},
+  linaza:{n:'linaza',c:'sem',u:'cda',k:37,p:1.3,f:1.9,e:'🟤'},
+  ajonjoli:{n:'ajonjolí',c:'sem',u:'cda',k:52,p:1.6,f:1.1,a:['sesamo'],e:'⚪'},
+  // Despensa
+  miel:{n:'miel',c:'des',u:'cdta',k:21,p:0,f:0,sg:1,e:'🍯'},
+  cocoa:{n:'cacao en polvo sin azúcar',c:'des',u:'cda',k:12,p:1,f:1.8,a:['cacao'],e:'🍫'},
+  chocolate:{n:'chocolate bitter',c:'des',u:'onza',k:55,p:0.8,f:1,a:['cacao','leche','lactosa'],sg:1,e:'🍫'},
+  sillao:{n:'sillao',c:'des',u:'cdta',k:3,p:0.3,f:0,a:['soya','gluten'],e:'🥢'},
+  mostaza:{n:'mostaza',c:'des',u:'cdta',k:3,p:0.2,f:0.2,a:['mostaza'],e:'🟡'}
+};
+
+/* ---------- Grupos de variantes reutilizables ---------- */
+const P = {
+  // fruta picada (~1/2 taza)
+  FR:[['platano',0.5],['manzana',0.5],['pera',0.5],['fresa',5],['mango',0.33],['papaya',0.5],['pina',0.5],['uva',0.5],
+      ['mandarina',1],['aguaymanto',8],['arandano',0.33],['kiwi',1],['durazno',1],['melon',0.5],['sandia',0.5]],
+  // fruta para licuar
+  FB:[['platano',1],['fresa',6],['mango',0.5],['papaya',1],['pina',1],['durazno',1],['arandano',0.5],['pera',1]],
+  // fruta entera para llevar
+  FE:[['granadilla',1],['mandarina',2],['platano',1],['manzana',1],['pera',1],['durazno',1],['aguaymanto',10],['uva',0.75]],
+  // fruta en láminas / para untar
+  FU:[['platano',0.5],['fresa',4],['manzana',0.5],['pera',0.5],['durazno',0.5],['kiwi',1],['mango',0.25]],
+  // topping crocante
+  TOP:[['avena',2],['kiwicha',2],['chia',1],['linaza',1],['coco',1],['almendras',1],['nueces',1],['ajonjoli',1],['mani',1]],
+  // verduras crudas en bastones
+  VB:[['zanahoria',1],['pepino',0.5],['pimiento',0.5],['apio',2],['cherry',6]],
+  // proteína para sándwich o wrap
+  PR:[
+    {n:'pollo deshilachado',i:[['pollo',0.33]],pp:'Usa pollo ya sancochado o a la plancha y deshiláchalo.'},
+    {n:'jamón de pavita',i:[['pavita',2]]},
+    {n:'huevo',i:[['huevo',1]],eq:'cocina',m:12,pp:'Sancocha el huevo 10 minutos, enfríalo en agua fría y córtalo en rodajas.'},
+    {n:'queso fresco',i:[['queso',1]]},
+    {n:'atún',i:[['atun',0.33],['limon',0.25]],pp:'Escurre bien el atún y mézclalo con unas gotas de limón.'},
+    {n:'queso edam',i:[['queso_m',1]]}
+  ],
+  // verdura para sándwich
+  VH:[{n:'lechuga',i:[['lechuga',2]]},['tomate',0.5],{n:'pepino',i:[['pepino',0.25]]},{n:'palta',i:[['palta',0.25]]},
+      {n:'zanahoria rallada',i:[['zanahoria',0.5]]},{n:'espinaca',i:[['espinaca',0.5]]}],
+  // verduras para tortilla de huevo
+  VT:[{n:'espinaca',i:[['espinaca',1]]},{n:'zapallito',i:[['zapallito',0.5]]},{n:'brócoli',i:[['brocoli',0.5]]},
+      {n:'choclo',i:[['choclo',0.33]]},{n:'zanahoria rallada',i:[['zanahoria',0.5]]},['tomate',0.5],
+      {n:'queso',i:[['queso_m',1]]},{n:'papa',i:[['papa',1]],m:25}],
+  // rellenos para muffins de huevo
+  VM:[{n:'espinaca',i:[['espinaca',0.5]]},{n:'zapallito',i:[['zapallito',0.5]]},{n:'brócoli',i:[['brocoli',0.5]]},
+      {n:'pimiento',i:[['pimiento',0.5]]},['tomate',1],{n:'queso',i:[['queso_m',2]]},{n:'jamón de pavita',i:[['pavita',3]]},
+      {n:'choclo',i:[['choclo',0.5]]}],
+  // toppings de pizza
+  PZ:[{n:'jamón de pavita',i:[['pavita',2]]},{n:'pollo',i:[['pollo',0.25]]},{n:'choclo',i:[['choclo',0.33]]},
+      {n:'pimiento',i:[['pimiento',0.33]]},{n:'zapallito',i:[['zapallito',0.5]]},{n:'brócoli',i:[['brocoli',0.33]]},
+      {n:'espinaca',i:[['espinaca',0.5]]}]
+};
+
+/* ---------- Recetas base ----------
+ n nombre ({a},{b},{c} = variantes), t d/s, m minutos, eq equipos, e edad mínima,
+ c conservación (A ambiente, G gel frío, F fruta cortada, T termo, B bebida fría), cx conservación fija,
+ na días en refri si se prepara la noche anterior, on necesita reposar la noche, r rinde (loncheras),
+ pu porción [cantidad, unidad] para 10-11 años, i ingredientes fijos, s variantes, sym variantes intercambiables,
+ p pasos, tip consejo extra */
+const RECETAS = [
+/* ================= DULCES ================= */
+{id:'brochetas_fruta',n:'Brochetas de {a} y {b}',t:'d',m:10,eq:[],e:4,c:'F',i:[['limon',0.25]],s:{a:'FR',b:'FR'},sym:1,
+ p:['Lava y corta {a} y {b} en cubos de unos 2 cm.','Ensártalos alternando en palitos de brocheta. Para los más chicos, corta la punta del palito.','Rocía unas gotas de limón para que no se oscurezcan.']},
+{id:'parfait',n:'Parfait de yogurt con {a} y {b}',t:'d',m:5,eq:[],e:4,c:'G',i:[['yogurt',0.75]],s:{a:'FR',b:'TOP'},
+ p:['En un frasco con tapa pon la mitad del yogurt.','Agrega {a} picado y cubre con el resto del yogurt.','Lleva {b} en un taperito aparte para que lo eche al momento de comer y quede crocante.']},
+{id:'sushi_platano',n:'Sushi de plátano con {a}',t:'d',m:5,eq:[],e:4,c:'A',i:[['tortilla',1],['platano',1]],
+ s:{a:[{n:'mantequilla de maní',i:[['mani_crema',1]]},{n:'chía y canela',i:[['chia',1]]},{n:'coco rallado',i:[['coco',1]]},{n:'yogurt griego',i:[['yogurt_g',0.12]]},{n:'cacao',i:[['cocoa',1],['miel',1]]}]},
+ p:['Unta la tortilla con {a}.','Pon el plátano entero en un borde y enrolla bien apretado.','Corta en rodajas de 2 cm, como si fueran makis.']},
+{id:'galletas_manzana',n:'Galletas de manzana con {a} y {b}',t:'d',m:5,eq:[],e:4,c:'F',i:[['manzana',1],['limon',0.25]],
+ s:{a:[{n:'mantequilla de maní',i:[['mani_crema',1]]},{n:'yogurt griego',i:[['yogurt_g',0.12]]}],b:'TOP'},
+ p:['Corta la manzana en rodajas horizontales de 1 cm y sácales el centro con un cuchillo o una tapita.','Pásales limón para que no se oscurezcan.','Lleva {a} y {b} aparte para que arme sus "galletas" en el recreo.']},
+{id:'ensalada_frutas',n:'Ensalada de {a}, {b} y {c}',t:'d',m:10,eq:[],e:4,c:'F',i:[['naranja',0.5]],s:{a:'FR',b:'FR',c:'FR'},sym:1,
+ p:['Pica {a}, {b} y {c} en cubitos.','Mezcla con el jugo de media naranja: evita que se oscurezca y le da sabor.','Sirve en táper hermético.']},
+{id:'bolitas_energia',n:'Bolitas energéticas de avena con {a} y {b}',t:'d',m:15,eq:[],e:4,c:'A',cx:1,na:5,r:3,pu:[3,'bolitas'],i:[['avena',8],['miel',2]],
+ s:{a:[{n:'mantequilla de maní',i:[['mani_crema',3]]},{n:'plátano maduro',i:[['platano',1]]},{n:'coco',i:[['coco',3]]}],
+    b:[{n:'cacao',i:[['cocoa',1]]},{n:'pasas',i:[['pasas',2]]},{n:'chía',i:[['chia',1]]},{n:'linaza',i:[['linaza',1]]},{n:'coco rallado',i:[['coco',2]]}]},
+ p:['Mezcla la avena con {a}, {b} y la miel hasta formar una masa que se pueda moldear (si está seca, agrega una cucharadita de agua).','Forma bolitas del tamaño de una uva grande.','Refrigera 10 minutos para que agarren firmeza.']},
+{id:'pan_queso_fruta',n:'Pan con queso fresco y {a}',t:'d',m:5,eq:[],e:4,c:'G',i:[['pan_molde',2],['queso',1]],s:{a:'FU'},
+ p:['Corta {a} en láminas finas.','Arma el sándwich con el queso fresco y la fruta.','Córtalo en triángulos o con un molde de galletas para que sea más divertido.']},
+{id:'fruta_dip',n:'Bastones de {a} con dip de yogurt',t:'d',m:5,eq:[],e:4,c:'G',i:[['yogurt_g',0.33],['miel',1]],
+ s:{a:[['manzana',1],['pera',1],['fresa',6],['platano',1],['mango',0.5],['melon',1],['papaya',1]]},
+ p:['Corta {a} en bastones o trozos fáciles de mojar.','Mezcla el yogurt griego con la miel y una pizca de canela.','Lleva el dip en un taperito pequeño aparte.']},
+{id:'mix_crocante',n:'Mix crocante de {a}, {b} y cancha',t:'d',m:5,eq:[],e:6,c:'A',i:[['cancha',0.5]],
+ s:{a:[['almendras',1],['nueces',1],['mani',1]],b:[['pasas',1],['coco',1],['kiwicha',2],['ajonjoli',1]]},
+ p:['Mezcla {a}, {b} y la cancha en una bolsita o táper.','Agítalo para que se repartan bien.']},
+{id:'avena_overnight',n:'Avena remojada con {a}',t:'d',m:5,eq:[],e:4,c:'G',on:1,na:2,i:[['avena',4],['leche',0.5],['chia',1]],s:{a:'FR'},
+ p:['En un frasco mezcla la avena, la leche, la chía y una pizca de canela.','Tapa y deja en la refri toda la noche.','En la mañana agrega {a} picado encima y listo.']},
+{id:'pudin_chia',n:'Pudín de chía con {a}',t:'d',m:5,eq:[],e:4,c:'G',on:1,na:3,i:[['chia',2],['leche',0.5],['miel',1]],s:{a:'FR'},
+ p:['Mezcla la chía con la leche, la miel y una gota de vainilla.','Remueve a los 5 minutos para que no se formen grumos y refrigera toda la noche.','En la mañana agrega {a} picado.']},
+{id:'combo_fruta',n:'Combo lonchera: {a} + {b}',t:'d',m:5,eq:[],e:4,c:'A',s:{a:'FE',
+ b:[{n:'cubitos de queso fresco',i:[['queso',1.5]]},{n:'huevo sancochado',i:[['huevo',1]],eq:'cocina',m:12,pp:'Sancocha el huevo 10 minutos, enfríalo en agua fría y pélalo.'},
+    {n:'yogurt natural',i:[['yogurt',0.75]]},{n:'almendras',i:[['almendras',2]],e:6},{n:'maní tostado',i:[['mani',2]],e:6}]},
+ p:['Lava bien {a} y llévala entera o en trozos, según la fruta.','Acompaña con {b}: la fruta da energía y {b} aporta proteína para que aguante hasta la salida.']},
+{id:'fruta_queso',n:'Cubitos de {a} y queso fresco con {b}',t:'d',m:5,eq:[],e:4,c:'G',i:[['queso',1]],
+ s:{a:[['pera',1],['manzana',1],['mango',0.5],['sandia',1],['melon',1],['durazno',1],['fresa',6],['papaya',1]],
+    b:[{n:'miel',i:[['miel',1]]},{n:'canela',i:[]},{n:'nueces',i:[['nueces',1]]},{n:'chía',i:[['chia',1]]}]},
+ p:['Corta {a} y el queso fresco en cubos de tamaño parecido.','Mezcla y espolvorea {b} por encima.']},
+{id:'mug_cake',n:'Queque en taza de avena y {a}',t:'d',m:5,eq:['micro'],e:4,c:'A',cx:1,i:[['huevo',1],['avena',4],['leche',0.12],['miel',1]],
+ s:{a:[{n:'plátano',i:[['platano',0.5]]},{n:'manzana',i:[['manzana',0.5]]},{n:'zanahoria',i:[['zanahoria',0.5]]},{n:'cacao',i:[['cocoa',1]]},{n:'arándanos',i:[['arandano',0.25]]}]},
+ p:['En una taza grande bate el huevo con la leche, la miel y una pizca de polvo de hornear.','Agrega la avena y {a} (rallado o aplastado); mezcla bien.','Cocina en el microondas 1 minuto y medio a potencia alta. Deja enfriar antes de desmoldar.']},
+{id:'manzana_asada',n:'Manzana asada con canela y {a}',t:'d',m:5,eq:['micro'],e:4,c:'A',cx:1,i:[['manzana',1]],s:{a:'TOP'},
+ p:['Corta la manzana en cubos, espolvorea canela y cocina en el microondas 2 minutos en un recipiente tapado.','Deja enfriar y pásala a un táper.','Lleva {a} aparte para echarlo encima al momento de comer.']},
+{id:'fruta_chocolate',n:'{a} bañado en chocolate bitter',t:'d',m:10,eq:['micro'],e:4,c:'A',cx:1,i:[['chocolate',2]],
+ s:{a:[{n:'fresas',i:[['fresa',6]]},{n:'plátano',i:[['platano',1]]},{n:'mandarina',i:[['mandarina',1]]},{n:'mango',i:[['mango',0.5]]},{n:'kiwi',i:[['kiwi',1]]},{n:'pera',i:[['pera',1]]}]},
+ p:['Corta {a} en trozos y sécalos bien.','Derrite el chocolate en el microondas en tandas de 20 segundos, removiendo entre cada una.','Baña la mitad de cada trozo y ponlos sobre papel manteca.','Refrigera 10 minutos hasta que endurezca.'],
+ tip:'En días de calor el chocolate se ablanda: llévalo con gel frío.'},
+{id:'galletas_avena',n:'Galletas de avena y plátano con {a}',t:'d',m:25,eq:['horno'],e:4,c:'A',cx:1,na:4,r:4,pu:[3,'galletas'],i:[['platano',2],['avena',10]],
+ s:{a:[{n:'pasas',i:[['pasas',2]]},{n:'chispas de chocolate',i:[['chocolate',2]]},{n:'coco',i:[['coco',2]]},{n:'nueces',i:[['nueces',2]]},{n:'chía',i:[['chia',1]]},{n:'cacao',i:[['cocoa',2]]},{n:'manzana rallada',i:[['manzana',1]]}]},
+ p:['Precalienta el horno a 180 °C.','Aplasta los plátanos con un tenedor y mezcla con la avena y {a}.','Forma galletas con una cuchara sobre una bandeja con papel manteca.','Hornea 15–18 minutos hasta que doren por debajo.']},
+{id:'muffins_avena',n:'Muffins de avena y {a}',t:'d',m:30,eq:['horno'],e:4,c:'A',cx:1,na:3,r:6,pu:[2,'muffins'],
+ i:[['huevo',2],['harina',1],['avena',6],['platano',2],['leche',0.5],['miel',3]],
+ s:{a:[{n:'arándanos',i:[['arandano',0.5]]},{n:'manzana',i:[['manzana',1]]},{n:'zanahoria',i:[['zanahoria',1]]},{n:'pera',i:[['pera',1]]},{n:'cacao',i:[['cocoa',2]]},{n:'fresa',i:[['fresa',8]]}]},
+ p:['Precalienta el horno a 180 °C y engrasa un molde de muffins.','Aplasta los plátanos y bate con los huevos, la leche, la miel y un chorrito de aceite.','Agrega la harina integral, la avena, 1 cdta de polvo de hornear y {a} picado o rallado.','Llena los moldes a 3/4 y hornea 20 minutos, hasta que un palito salga limpio.']},
+{id:'queque_platano',n:'Queque de plátano y {a}',t:'d',m:60,eq:['horno'],e:4,c:'A',cx:1,na:4,r:8,pu:[1,'tajada'],
+ i:[['platano',3],['huevo',2],['harina',1.5],['miel',3],['mantequilla',3]],
+ s:{a:[{n:'nueces',i:[['nueces',3]]},{n:'pasas',i:[['pasas',3]]},{n:'chispas de chocolate',i:[['chocolate',3]]},{n:'coco',i:[['coco',3]]},{n:'chía',i:[['chia',2]]},{n:'arándanos',i:[['arandano',0.5]]}]},
+ p:['Precalienta el horno a 180 °C.','Aplasta los plátanos y bate con los huevos, la mantequilla derretida y la miel.','Agrega la harina con 1 cdta de polvo de hornear y una pizca de canela; incorpora {a}.','Vierte en un molde engrasado y hornea 45–50 minutos.']},
+{id:'panqueques',n:'Panqueques mini de avena y {a}',t:'d',m:20,eq:['cocina'],e:4,c:'A',cx:1,r:2,pu:[4,'panqueques'],i:[['huevo',1],['avena',6],['leche',0.25]],
+ s:{a:[{n:'plátano',i:[['platano',1]]},{n:'manzana',i:[['manzana',1]]},{n:'zanahoria',i:[['zanahoria',1]]},{n:'zapallo cocido',i:[['zapallo',0.5]]},{n:'arándanos',i:[['arandano',0.33]]},{n:'cacao y plátano',i:[['cocoa',1],['platano',0.5]]}]},
+ p:['Licúa o bate con tenedor el huevo, la avena, la leche y {a} (rallado o aplastado) hasta tener una mezcla espesa.','Calienta una sartén con unas gotas de aceite a fuego medio.','Echa cucharadas de mezcla y voltea cuando salgan burbujitas (1–2 minutos por lado).']},
+{id:'barritas_avena',n:'Barritas de avena con {a}',t:'d',m:30,eq:['horno'],e:4,c:'A',cx:1,na:5,r:6,pu:[1,'barrita'],i:[['avena',16],['platano',2],['miel',3]],
+ s:{a:[{n:'mantequilla de maní',i:[['mani_crema',3]]},{n:'pasas',i:[['pasas',3]]},{n:'coco',i:[['coco',3]]},{n:'chispas de chocolate',i:[['chocolate',2]]},{n:'nueces',i:[['nueces',3]]},{n:'ajonjolí',i:[['ajonjoli',2]]},{n:'kiwicha pop',i:[['kiwicha',4]]}]},
+ p:['Precalienta el horno a 180 °C.','Aplasta los plátanos y mezcla con la avena, la miel y {a}.','Extiende la mezcla en una fuente con papel manteca (1,5 cm de alto) y presiona bien.','Hornea 20 minutos, deja enfriar por completo y corta en barritas.']},
+{id:'chips_manzana',n:'Chips de manzana al horno',t:'d',m:90,eq:['horno'],e:4,c:'A',cx:1,na:7,r:2,pu:[1,'puñado'],i:[['manzana',2]],s:{},
+ p:['Precalienta el horno a 120 °C.','Corta las manzanas en rodajas muy finas y espolvorea canela.','Hornea 1 hora y media, volteando a la mitad, hasta que estén secas.','Deja enfriar: se ponen crocantes al enfriarse.']},
+{id:'tostada_francesa',n:'Tostadas francesas con {a}',t:'d',m:15,eq:['cocina'],e:4,c:'A',cx:1,i:[['pan_molde',2],['huevo',1],['leche',0.25]],s:{a:'FU'},
+ p:['Bate el huevo con la leche, una pizca de canela y vainilla.','Pasa el pan por la mezcla y dóralo en sartén con unas gotas de aceite, 2 minutos por lado.','Córtalo en tiras y acompaña con {a} picado.']},
+{id:'platano_plancha',n:'Plátano de isla a la plancha con {a}',t:'d',m:10,eq:['cocina'],e:4,c:'A',cx:1,i:[['platano_isla',1],['mantequilla',1]],s:{a:'TOP'},
+ p:['Corta el plátano en rodajas gruesas.','Dóralo en sartén con la mantequilla y espolvorea canela.','Pásalo al táper y lleva {a} aparte para espolvorear.']},
+{id:'batido',n:'Batido de {a} y {b} con {c}',t:'d',m:5,eq:['licua'],e:4,c:'B',cx:1,s:{a:'FB',b:'FB',c:[{n:'leche',i:[['leche',1]]},{n:'yogurt',i:[['yogurt',1]]}]},sym:1,
+ p:['Licúa {a}, {b} y {c} bien frío hasta que quede cremoso.','Sírvelo en una botella térmica bien cerrada.']},
+{id:'batido_verde',n:'Batido verde de {a} con espinaca',t:'d',m:5,eq:['licua'],e:4,c:'B',cx:1,i:[['espinaca',0.5],['platano',0.5],['naranja',1]],
+ s:{a:[{n:'piña',i:[['pina',1]]},{n:'mango',i:[['mango',0.5]]},{n:'manzana',i:[['manzana',1]]},{n:'pera',i:[['pera',1]]},{n:'kiwi',i:[['kiwi',1]]},{n:'fresa',i:[['fresa',5]]}]},
+ p:['Exprime la naranja.','Licúa el jugo con la espinaca, el plátano y {a} hasta que no queden hojitas.','Sírvelo bien frío en botella térmica: el plátano y la fruta esconden el sabor de la espinaca.']},
+{id:'galletas_quinua',n:'Galletas de quinua y {a}',t:'d',m:30,eq:['horno'],e:4,c:'A',cx:1,na:5,r:5,pu:[3,'galletas'],i:[['quinua',1],['avena',6],['huevo',1],['miel',3]],
+ s:{a:[{n:'pasas',i:[['pasas',2]]},{n:'coco',i:[['coco',2]]},{n:'chispas de chocolate',i:[['chocolate',2]]},{n:'ajonjolí',i:[['ajonjoli',2]]},{n:'nueces',i:[['nueces',2]]}]},
+ p:['Precalienta el horno a 180 °C. Usa quinua ya cocida y fría.','Mezcla la quinua con la avena, el huevo, la miel, una pizca de canela y {a}.','Forma galletas planas sobre papel manteca.','Hornea 20 minutos hasta que doren.']},
+{id:'barras_kiwicha',n:'Barras de kiwicha pop con {a}',t:'d',m:15,eq:['micro'],e:4,c:'A',cx:1,na:7,r:4,pu:[1,'barra'],i:[['kiwicha',12],['miel',6]],
+ s:{a:[{n:'mantequilla de maní',i:[['mani_crema',2]]},{n:'pasas',i:[['pasas',2]]},{n:'coco',i:[['coco',2]]},{n:'chispas de chocolate',i:[['chocolate',2]]},{n:'ajonjolí',i:[['ajonjoli',2]]}]},
+ p:['Calienta la miel 40 segundos en el microondas.','Mezcla rápido con la kiwicha pop y {a}.','Presiona la mezcla en un molde con papel manteca y refrigera 10 minutos antes de cortar.']},
+{id:'arroz_leche',n:'Arroz con leche ligero con {a}',t:'d',m:30,eq:['cocina'],e:4,c:'G',na:3,r:4,pu:[0.5,'taza'],i:[['arroz',1],['leche',3],['miel',3]],
+ s:{a:[{n:'pasas',i:[['pasas',3]]},{n:'coco',i:[['coco',3]]},{n:'manzana',i:[['manzana',1]]},{n:'quinua',i:[['quinua',0.5]]}]},
+ p:['En una olla calienta la leche con una rama de canela y el arroz ya cocido.','Cocina a fuego bajo 20–25 minutos, removiendo, hasta que espese.','Apaga, agrega la miel y {a}.','Deja enfriar y guárdalo en la refri en porciones.']},
+{id:'mazamorra_quinua',n:'Mazamorra de quinua con {a}',t:'d',m:25,eq:['cocina'],e:4,c:'G',na:3,r:3,pu:[0.75,'taza'],i:[['quinua',1],['leche',1.5],['miel',2]],
+ s:{a:[{n:'manzana',i:[['manzana',1]]},{n:'pera',i:[['pera',1]]},{n:'piña',i:[['pina',1]]},{n:'plátano',i:[['platano',1]]},{n:'pasas',i:[['pasas',3]]}]},
+ p:['Usa quinua bien lavada y cocida.','En una olla mezcla la quinua con la leche, canela y {a} picado.','Cocina a fuego bajo 15 minutos, removiendo, hasta que espese.','Endulza con la miel al final. Se puede comer fría o tibia (en termo).']},
+{id:'compota',n:'Compota de {a} sin azúcar',t:'d',m:15,eq:['cocina'],e:4,c:'A',cx:1,na:4,r:3,pu:[0.5,'taza'],
+ s:{a:[{n:'manzana',i:[['manzana',3]]},{n:'pera',i:[['pera',3]]},{n:'durazno',i:[['durazno',4]]},{n:'mango',i:[['mango',1.5]]},{n:'fresa',i:[['fresa',20]]},{n:'manzana y pera',i:[['manzana',2],['pera',2]]}]},
+ p:['Pela y pica {a}.','Cocina en una olla con 1/4 de taza de agua y una rama de canela, tapado y a fuego bajo, 10 minutos.','Aplasta con tenedor o licúa si la quiere más lisa.','Guárdala en frascos limpios en la refri.']},
+{id:'mousse_palta',n:'Mousse de palta y cacao',t:'d',m:10,eq:['licua'],e:4,c:'G',i:[['palta',0.5],['cocoa',2],['platano',1],['miel',1]],s:{},
+ p:['Licúa la palta, el plátano, el cacao y la miel hasta que esté cremoso.','Sírvelo en un frasco con tapa.','Nadie adivina que tiene palta: el cacao y el plátano mandan.']},
+{id:'pan_mani',n:'Pan integral con mantequilla de maní y {a}',t:'d',m:5,eq:[],e:4,c:'A',i:[['pan_molde',2],['mani_crema',1]],
+ s:{a:[['platano',0.5],['fresa',4],['manzana',0.5],['pera',0.5],{n:'chía',i:[['chia',1]]}]},
+ p:['Unta el pan con la mantequilla de maní.','Agrega {a} (en láminas finas si es fruta) y cierra el sándwich.','Córtalo en cuadraditos.']},
+{id:'brownies_camote',n:'Brownies de camote con {a}',t:'d',m:45,eq:['horno','cocina'],e:4,c:'A',cx:1,na:4,r:8,pu:[1,'cuadrado'],
+ i:[['camote',1],['huevo',2],['cocoa',3],['avena',6],['miel',3]],
+ s:{a:[{n:'nueces',i:[['nueces',3]]},{n:'chispas de chocolate',i:[['chocolate',3]]},{n:'plátano',i:[['platano',1]]},{n:'coco',i:[['coco',2]]}]},
+ p:['Sancocha el camote y haz un puré.','Precalienta el horno a 180 °C.','Mezcla el puré con los huevos, el cacao, la avena, la miel, una pizca de polvo de hornear y {a}.','Vierte en una fuente con papel manteca y hornea 25 minutos. Enfría antes de cortar.']},
+{id:'queque_zanahoria',n:'Queque de zanahoria con {a}',t:'d',m:60,eq:['horno'],e:4,c:'A',cx:1,na:4,r:8,pu:[1,'tajada'],
+ i:[['zanahoria',2],['huevo',3],['harina',1.5],['miel',4],['naranja',1]],
+ s:{a:[{n:'pasas',i:[['pasas',3]]},{n:'nueces',i:[['nueces',3]]},{n:'coco',i:[['coco',3]]},{n:'canela extra',i:[]}]},
+ p:['Precalienta el horno a 180 °C.','Bate los huevos con la miel, el jugo de la naranja y 1/4 de taza de aceite.','Agrega la harina con 1 cdta de polvo de hornear, canela, la zanahoria rallada y {a}.','Hornea en molde engrasado 45 minutos.']},
+{id:'galletas_mani',n:'Galletas de mantequilla de maní con {a}',t:'d',m:20,eq:['horno'],e:4,c:'A',cx:1,na:5,r:4,pu:[2,'galletas'],i:[['mani_crema',6],['huevo',1],['miel',3]],
+ s:{a:[{n:'avena',i:[['avena',4]]},{n:'chispas de chocolate',i:[['chocolate',2]]},{n:'ajonjolí',i:[['ajonjoli',2]]},{n:'canela',i:[]}]},
+ p:['Precalienta el horno a 180 °C.','Mezcla la mantequilla de maní, el huevo, la miel y {a}.','Forma bolitas y aplánalas con un tenedor sobre papel manteca.','Hornea 10–12 minutos; endurecen al enfriar.']},
+{id:'crepas',n:'Crepas de avena rellenas de {a}',t:'d',m:20,eq:['cocina','licua'],e:4,c:'A',cx:1,r:2,pu:[2,'crepas'],i:[['huevo',2],['avena',6],['leche',0.75]],
+ s:{a:[{n:'plátano',i:[['platano',1]]},{n:'fresas',i:[['fresa',6]]},{n:'manzana con canela',i:[['manzana',1]]},{n:'mantequilla de maní',i:[['mani_crema',2]]},{n:'mango',i:[['mango',0.5]]}]},
+ p:['Licúa los huevos, la avena, la leche y una pizca de canela.','En sartén antiadherente caliente, echa un cucharón de mezcla y extiende; voltea al minuto.','Rellena con {a}, enrolla y corta en mitades.']},
+{id:'donas_manzana',n:'Donas de manzana con yogurt y {a}',t:'d',m:10,eq:[],e:4,c:'G',i:[['manzana',1],['yogurt_g',0.25],['limon',0.25]],s:{a:'TOP'},
+ p:['Corta la manzana en rodajas de 1 cm y sácales el centro para que parezcan donas.','Pásales limón.','Unta el yogurt griego encima como si fuera glaseado y decora con {a}.']},
+
+/* ================= SALADOS ================= */
+{id:'pan_palta',n:'Pan con palta y {a}',t:'s',m:5,eq:[],e:4,c:'G',i:[['pan_frances',1],['palta',0.33],['limon',0.25]],
+ s:{a:[['tomate',0.5],{n:'queso fresco',i:[['queso',1]]},{n:'huevo sancochado',i:[['huevo',1]],eq:'cocina',m:12,pp:'Sancocha el huevo 10 minutos, enfríalo y córtalo en rodajas.'},
+    {n:'pollo deshilachado',i:[['pollo',0.25]]},{n:'pepino',i:[['pepino',0.25]]},{n:'jamón de pavita',i:[['pavita',1]]}]},
+ p:['Aplasta la palta con unas gotas de limón y una pizca de sal.','Abre el pan, úntalo con la palta y agrega {a}.','Envuélvelo en papel film para que la palta no se oscurezca.']},
+{id:'sandwich',n:'Sándwich de {a} con {b}',t:'s',m:5,eq:[],e:4,c:'G',i:[['pan_molde',2]],s:{a:'PR',b:'VH'},
+ p:['Arma el sándwich con {a} y {b}.','Córtalo en triángulos y envuélvelo bien.']},
+{id:'wrap',n:'Wrap de {a} con {b}',t:'s',m:5,eq:[],e:4,c:'G',i:[['tortilla',1]],s:{a:'PR',b:'VH'},
+ p:['Calienta la tortilla 10 segundos en sartén o microondas para que no se rompa (opcional).','Rellena con {a} y {b}.','Enrolla apretado, corta por la mitad y envuélvelo en papel film.']},
+{id:'bastones_yogurt',n:'Bastones de {a} y {b} con dip de yogurt',t:'s',m:10,eq:[],e:4,c:'G',i:[['yogurt_g',0.33],['limon',0.25]],s:{a:'VB',b:'VB'},sym:1,
+ p:['Mezcla el yogurt griego con limón, sal y orégano.','Corta {a} y {b} en bastones.','Lleva el dip aparte para mojar.']},
+{id:'hummus',n:'Hummus {a} con bastones de {b}',t:'s',m:15,eq:['licua'],e:4,c:'G',i:[['garbanzo',0.5],['limon',0.5],['ajonjoli',1]],
+ s:{a:[{n:'clásico',i:[]},{n:'de betarraga',i:[['betarraga',0.5]],eq:'cocina',m:40,pp:'Sancocha la betarraga hasta que esté suave (30 minutos) y pélala.'},
+    {n:'de palta',i:[['palta',0.33]]},{n:'de zapallo',i:[['zapallo',0.5]],eq:'cocina',m:25,pp:'Sancocha el zapallo 10 minutos.'}],b:'VB'},
+ p:['Licúa los garbanzos cocidos con el limón, el ajonjolí, un chorrito de aceite, sal y 2–3 cdas de agua (agrega lo de la variante) hasta que esté cremoso.','Corta {b} en bastones.','Lleva el hummus en un taperito aparte para mojar.']},
+{id:'solterito',n:'Solterito para niños con {a}',t:'s',m:20,eq:['cocina'],e:4,c:'G',i:[['choclo',0.5],['queso',1],['tomate',0.5],['limon',0.5]],
+ s:{a:[{n:'pepino',i:[['pepino',0.25]]},{n:'tarwi',i:[['tarwi',0.25]]},{n:'arvejitas',i:[['arveja',0.25]]},{n:'palta',i:[['palta',0.25]]}]},
+ p:['Sancocha el choclo y desgránalo.','Pica el queso fresco y el tomate en cubitos y agrega {a}.','Mezcla todo con limón, un chorrito de aceite y sal.']},
+{id:'galletas_soda',n:'Galletas de soda con {a}',t:'s',m:5,eq:[],e:4,c:'G',i:[['galleta_soda',6]],
+ s:{a:[{n:'palta',i:[['palta',0.25]]},{n:'queso fresco',i:[['queso',1]]},{n:'atún',i:[['atun',0.25],['limon',0.25]]},
+    {n:'huevo duro',i:[['huevo',1]],eq:'cocina',m:12,pp:'Sancocha el huevo 10 minutos y pícalo.'},{n:'hummus',i:[['garbanzo',0.33],['limon',0.25]],eq:'licua',m:10,pp:'Licúa los garbanzos con limón, aceite, sal y un poco de agua.'}]},
+ p:['Prepara el acompañamiento ({a}) en un taperito.','Lleva las galletas aparte para que no se humedezcan y arme sus galletitas en el recreo.']},
+{id:'rollitos_pavita',n:'Rollitos de pavita con {a}',t:'s',m:5,eq:[],e:4,c:'G',i:[['pavita',3]],
+ s:{a:[{n:'queso edam',i:[['queso_m',2]]},{n:'palta',i:[['palta',0.25]]},{n:'bastones de pepino',i:[['pepino',0.33]]},{n:'zanahoria rallada',i:[['zanahoria',0.5]]},{n:'queso fresco',i:[['queso',1]]}]},
+ p:['Extiende cada tajada de jamón de pavita.','Pon {a} en un borde y enrolla.','Sujétalos con un palito si hace falta.']},
+{id:'ensalada_atun',n:'Ensalada de atún con {a} y {b}',t:'s',m:10,eq:[],e:4,c:'G',i:[['atun',0.5],['limon',0.5]],sym:1,
+ s:{a:'X',b:'X'},
+ p:['Escurre el atún.','Mezcla con {a} y {b} picados, limón, un chorrito de aceite y sal.','Si quieres, lleva galletas o tostadas aparte.']},
+{id:'brochetas_queso',n:'Brochetas de queso fresco, {a} y {b}',t:'s',m:10,eq:[],e:4,c:'G',i:[['queso',1.5]],sym:1,
+ s:{a:'Y',b:'Y'},
+ p:['Corta el queso fresco en cubos.','Ensarta en palitos alternando el queso con {a} y {b}.','Para los más chicos, corta la punta del palito.']},
+{id:'mix_salado',n:'Mix salado de cancha, {a} y {b}',t:'s',m:5,eq:[],e:6,c:'A',i:[['cancha',0.5]],
+ s:{a:[['mani',1],['almendras',1],['nueces',1]],b:[{n:'kiwicha pop',i:[['kiwicha',2]]},{n:'ajonjolí tostado',i:[['ajonjoli',1]]},{n:'garbanzos crocantes',i:[['garbanzo',0.25]],eq:'horno',m:40,pp:'Hornea los garbanzos cocidos con aceite y sal a 200 °C por 30 minutos.'}]},
+ p:['Mezcla la cancha con {a} y {b} en una bolsita o táper.','Agítalo para que se repartan bien.']},
+{id:'tostadas',n:'Tostadas integrales con {a}',t:'s',m:5,eq:[],e:4,c:'G',i:[['tostada',3]],
+ s:{a:[{n:'palta y tomate',i:[['palta',0.25],['tomate',0.5]]},{n:'queso fresco',i:[['queso',1]]},{n:'atún con limón',i:[['atun',0.25],['limon',0.25]]},
+    {n:'huevo duro',i:[['huevo',1]],eq:'cocina',m:12,pp:'Sancocha el huevo 10 minutos y pícalo.'},{n:'hummus',i:[['garbanzo',0.33],['limon',0.25]],eq:'licua',m:10,pp:'Licúa los garbanzos con limón, aceite, sal y un poco de agua.'},
+    {n:'pollo y palta',i:[['pollo',0.25],['palta',0.2]]}]},
+ p:['Prepara el acompañamiento ({a}) en un taperito.','Lleva las tostadas aparte para que lleguen crocantes.']},
+{id:'huevo_combo',n:'Huevo sancochado con {a}',t:'s',m:15,eq:['cocina'],e:4,c:'G',i:[['huevo',1]],
+ s:{a:[{n:'bastones de zanahoria',i:[['zanahoria',1]]},{n:'tomates cherry',i:[['cherry',6]]},{n:'choclo',i:[['choclo',0.5]],m:20},{n:'papitas sancochadas',i:[['papa',1]],m:25},
+    {n:'galletas de soda',i:[['galleta_soda',4]]},{n:'palta',i:[['palta',0.25]]},{n:'pepino',i:[['pepino',0.5]]}]},
+ p:['Sancocha el huevo 10 minutos (junto con lo que haya que sancochar), enfríalo en agua fría y pélalo.','Acompáñalo con {a}.','Lleva una pizca de sal en un papelito.']},
+{id:'choclo_queso',n:'Choclo con queso',t:'s',m:20,eq:['cocina'],e:4,c:'G',i:[['choclo',0.5],['queso',1]],s:{},
+ p:['Sancocha el choclo 15 minutos en agua con un chorrito de leche o una ramita de anís (le da dulzor).','Córtalo en rodajas o desgránalo para los más chicos.','Acompáñalo con el queso fresco en tajadas.']},
+{id:'papitas',n:'Papitas sancochadas con {a}',t:'s',m:25,eq:['cocina'],e:4,c:'G',i:[['papa',2]],
+ s:{a:[{n:'queso fresco',i:[['queso',1]]},{n:'huevo duro',i:[['huevo',1]]},{n:'palta',i:[['palta',0.25]]},{n:'atún',i:[['atun',0.25]]}]},
+ p:['Sancocha las papitas con cáscara 20 minutos (si usas huevo, agrégalo en los últimos 10).','Córtalas en cubos.','Acompaña con {a} y una pizca de sal.']},
+{id:'causita',n:'Causita de {a}',t:'s',m:35,eq:['cocina'],e:4,c:'G',na:1,i:[['papa',2],['limon',0.5]],
+ s:{a:[{n:'pollo',i:[['pollo',0.33]]},{n:'atún',i:[['atun',0.33]]},{n:'palta',i:[['palta',0.33]]},{n:'huevo y palta',i:[['huevo',1],['palta',0.25]]},{n:'pollo y palta',i:[['pollo',0.25],['palta',0.25]]}]},
+ p:['Sancocha las papas (amarillas de preferencia), pélalas y prénsalas en caliente.','Amasa el puré con el limón, un chorrito de aceite y sal (sin ají para los peques).','En un táper pon una capa de papa, una de {a} y cierra con otra capa de papa.','Refrigera al menos 30 minutos.']},
+{id:'tortilla_huevo',n:'Tortilla de huevo con {a}',t:'s',m:15,eq:['cocina'],e:4,c:'G',i:[['huevo',2]],s:{a:'VT'},
+ p:['Pica o ralla {a} en trozos pequeños (si es papa, sancóchala antes).','Bate los huevos con sal y mezcla con {a}.','Cocina en sartén con unas gotas de aceite a fuego bajo y tapado, 4 minutos; voltea y cocina 2 más.','Corta en cuadraditos.']},
+{id:'muffins_huevo',n:'Muffins de huevo con {a} y {b}',t:'s',m:25,eq:['horno'],e:4,c:'G',na:3,r:3,pu:[2,'muffins'],i:[['huevo',6]],s:{a:'VM',b:'VM'},sym:1,
+ p:['Precalienta el horno a 180 °C y engrasa un molde de muffins.','Bate los huevos con sal y agrega {a} y {b} picados.','Llena los moldes a 3/4 y hornea 18–20 minutos.']},
+{id:'tequenos',n:'Tequeños al horno de {a}',t:'s',m:20,eq:['horno'],e:4,c:'G',i:[['tortilla',1]],
+ s:{a:[{n:'queso',i:[['queso_m',2]]},{n:'jamón y queso',i:[['pavita',2],['queso_m',1]]},{n:'pollo y queso',i:[['pollo',0.25],['queso_m',1]]},{n:'espinaca y queso',i:[['espinaca',0.5],['queso_m',1]]},{n:'choclo y queso',i:[['choclo',0.33],['queso_m',1]]}]},
+ p:['Precalienta el horno a 200 °C.','Corta la tortilla en 4 tiras, pon {a} en un extremo y enrolla apretado.','Pinta con un poco de aceite y hornea 10–12 minutos hasta dorar.']},
+{id:'quesadilla',n:'Quesadilla de {a}',t:'s',m:10,eq:['cocina'],e:4,c:'G',i:[['tortilla',1],['queso_m',1]],
+ s:{a:[{n:'pollo',i:[['pollo',0.25]]},{n:'choclo',i:[['choclo',0.33]]},{n:'espinaca',i:[['espinaca',0.5]]},['tomate',0.5],{n:'jamón de pavita',i:[['pavita',2]]},{n:'zapallito',i:[['zapallito',0.5]]}]},
+ p:['Pon el queso y {a} sobre media tortilla y dóblala.','Dórala en sartén sin aceite, 2 minutos por lado, hasta que el queso se derrita.','Corta en triángulos y deja enfriar antes de guardar.']},
+{id:'pizza_tortilla',n:'Pizza integral de {a}',t:'s',m:15,eq:['horno'],e:4,c:'G',i:[['tortilla',1],['tomate',1],['queso_m',1.5]],s:{a:'PZ'},
+ p:['Precalienta el horno a 200 °C.','Ralla el tomate, sazónalo con sal y orégano y úntalo sobre la tortilla.','Agrega el queso y {a}.','Hornea 8–10 minutos y corta en triángulos.']},
+{id:'pancitos_pizza',n:'Pancitos pizza de {a}',t:'s',m:15,eq:['horno'],e:4,c:'G',i:[['pan_frances',1],['tomate',0.5],['queso_m',1]],s:{a:'PZ'},
+ p:['Precalienta el horno a 200 °C.','Abre el pan en dos y úntalo con tomate rallado, sal y orégano.','Cubre con queso y {a}.','Hornea 8 minutos.']},
+{id:'croquetas_quinua',n:'Croquetas de quinua y {a}',t:'s',m:30,eq:['horno'],e:4,c:'A',na:3,r:2,pu:[4,'croquetas'],i:[['quinua',1],['huevo',1],['avena',3]],
+ s:{a:[{n:'queso',i:[['queso',1.5]]},{n:'zanahoria',i:[['zanahoria',1]]},{n:'espinaca',i:[['espinaca',1]]},{n:'atún',i:[['atun',0.5]]},{n:'choclo',i:[['choclo',0.5]]},{n:'zapallito',i:[['zapallito',1]]}]},
+ p:['Precalienta el horno a 200 °C. Usa quinua cocida y fría.','Mezcla la quinua con el huevo, la avena, sal y {a} picado o rallado.','Forma croquetas, ponlas en bandeja con papel manteca y píntalas con aceite.','Hornea 20 minutos, volteando a la mitad.']},
+{id:'nuggets',n:'Nuggets de pollo al horno con {a}',t:'s',m:35,eq:['horno'],e:4,c:'G',na:2,r:2,pu:[5,'nuggets'],i:[['pollo',1],['huevo',1]],
+ s:{a:[{n:'cancha molida',i:[['cancha',1]]},{n:'avena',i:[['avena',6]]},{n:'galleta de soda',i:[['galleta_soda',8]]},{n:'kiwicha pop',i:[['kiwicha',6]]},{n:'ajonjolí y avena',i:[['ajonjoli',2],['avena',4]]}]},
+ p:['Precalienta el horno a 200 °C.','Corta la pechuga cruda en trozos y sazona con sal y orégano.','Pasa cada trozo por huevo batido y luego por {a} triturado (en bolsa, con un rodillo).','Hornea 20 minutos en bandeja con papel manteca, volteando a la mitad.']},
+{id:'hamburguesitas',n:'Mini hamburguesas de {a}',t:'s',m:25,eq:['cocina'],e:4,c:'G',na:2,r:2,pu:[2,'hamburguesitas'],i:[['huevo',1],['avena',4],['cebolla',0.25]],
+ s:{a:[{n:'pollo',i:[['pollo',1]]},{n:'atún',i:[['atun',1]]},{n:'garbanzo',i:[['garbanzo',1]]},{n:'quinua',i:[['quinua',1]]}]},
+ p:['Pica muy fino o procesa {a} con la cebolla.','Mezcla con el huevo, la avena, sal y orégano.','Forma hamburguesitas de 5 cm y dóralas en sartén con poco aceite, 4 minutos por lado.','Llévalas en pan o con palitos de verdura.']},
+{id:'yuquitas',n:'Bolitas de yuca rellenas de queso',t:'s',m:40,eq:['cocina','horno'],e:4,c:'G',na:2,r:2,pu:[4,'bolitas'],i:[['yuca',2],['queso_m',2],['huevo',1]],s:{},
+ p:['Sancocha la yuca hasta que esté suave y haz un puré sin las hebras.','Mezcla con el huevo y sal.','Forma bolitas con un cubito de queso adentro.','Hornea a 200 °C por 20 minutos (o dóralas en sartén con poco aceite).']},
+{id:'chaufa',n:'Chaufa de {b} con {a}',t:'s',m:20,eq:['cocina'],e:4,c:'T',i:[['huevo',1],['cebolla',0.25],['sillao',2]],
+ s:{b:[{n:'arroz',i:[['arroz',1]]},{n:'quinua',i:[['quinua',1]]}],
+    a:[{n:'pollo',i:[['pollo',0.33]]},{n:'verduras',i:[['zanahoria',0.5],['arveja',0.25]]},{n:'jamón de pavita',i:[['pavita',2]]},{n:'atún',i:[['atun',0.33]]},{n:'choclo y zanahoria',i:[['choclo',0.33],['zanahoria',0.5]]}]},
+ p:['Usa {b} cocido del día anterior: queda más suelto.','En sartén con un poco de aceite haz una tortilla con el huevo y córtala en tiritas.','Saltea la cebolla y {a}, agrega {b}, el huevo y el sillao; mezcla 2 minutos.','Sírvelo caliente en termo.']},
+{id:'crema',n:'Crema de {a}',t:'s',m:30,eq:['cocina','licua'],e:4,c:'T',na:3,i:[['papa',1],['leche',0.5],['cebolla',0.25]],
+ s:{a:[{n:'zapallo',i:[['zapallo',1.5]]},{n:'zanahoria',i:[['zanahoria',2]]},{n:'brócoli',i:[['brocoli',1.5]]},{n:'espinaca',i:[['espinaca',2]]},{n:'arvejitas',i:[['arveja',1]]},{n:'zapallito',i:[['zapallito',1.5]]}]},
+ p:['Sancocha la papa, la cebolla y {a} en 2 tazas de agua con sal, 15–20 minutos.','Licúa con la leche hasta que quede cremoso.','Calienta de nuevo y sirve en termo precalentado.']},
+{id:'chips_verdura',n:'Chips de {a} al horno',t:'s',m:35,eq:['horno'],e:4,c:'A',cx:1,na:3,r:2,pu:[1,'puñado'],
+ s:{a:[{n:'camote',i:[['camote',2]]},{n:'papa',i:[['papa',2]]},{n:'plátano de isla',i:[['platano_isla',2]]},{n:'betarraga',i:[['betarraga',2]]},{n:'yuca',i:[['yuca',2]]},{n:'zapallito',i:[['zapallito',2]]}]},
+ p:['Precalienta el horno a 190 °C.','Corta {a} en láminas muy finas, sécalas con papel y mezcla con un chorrito de aceite y sal.','Extiéndelas sin encimar en bandeja con papel manteca.','Hornea 20–25 minutos, volteando a la mitad, hasta que estén crocantes.']},
+{id:'bastones_camote',n:'Bastones de camote al horno con dip de {a}',t:'s',m:35,eq:['horno'],e:4,c:'G',i:[['camote',1]],
+ s:{a:[{n:'palta',i:[['palta',0.33],['limon',0.25]]},{n:'yogurt y hierbas',i:[['yogurt_g',0.25]]},{n:'hummus',i:[['garbanzo',0.33],['limon',0.25]],eq:'licua'}]},
+ p:['Precalienta el horno a 200 °C.','Corta el camote en bastones y mézclalo con aceite, sal y orégano.','Hornea 25 minutos, volteando a la mitad.','Prepara el dip de {a} y llévalo aparte.']},
+{id:'canchita',n:'Canchita casera {a}',t:'s',m:10,eq:['cocina'],e:6,c:'A',cx:1,i:[['maiz_pop',4]],
+ s:{a:[{n:'con sal',i:[]},{n:'con mantequilla',i:[['mantequilla',2]]},{n:'con ajonjolí',i:[['ajonjoli',1]]}]},
+ p:['En una olla con tapa calienta una cucharada de aceite con el maíz.','Cuando empiece a reventar, mueve la olla y apaga cuando los estallidos se espacien.','Aliña la canchita {a} y una pizca de sal.']},
+{id:'garbanzos_crocantes',n:'Garbanzos crocantes al horno',t:'s',m:40,eq:['horno'],e:6,c:'A',cx:1,na:5,i:[['garbanzo',0.5]],s:{},
+ p:['Precalienta el horno a 200 °C.','Seca muy bien los garbanzos cocidos con papel.','Mézclalos con aceite, sal y orégano.','Hornea 30 minutos, moviendo la bandeja cada 10, hasta que estén crocantes.']},
+{id:'ensalada_tarwi',n:'Ensalada de tarwi (chocho) con {a}',t:'s',m:10,eq:[],e:4,c:'A',i:[['tarwi',0.33],['tomate',0.5],['limon',0.5]],
+ s:{a:[{n:'queso fresco',i:[['queso',1]]},{n:'choclo',i:[['choclo',0.33]],eq:'cocina',m:20,pp:'Sancocha el choclo y desgránalo.'},{n:'pepino',i:[['pepino',0.33]]},{n:'palta',i:[['palta',0.25]]}]},
+ p:['Usa tarwi ya desamargado (se vende listo en mercados).','Mézclalo con el tomate picado y {a}.','Aliña con limón, aceite y sal.']},
+{id:'pan_huevo',n:'Pan con huevo revuelto y {a}',t:'s',m:10,eq:['cocina'],e:4,c:'G',i:[['pan_frances',1],['huevo',1]],
+ s:{a:[['tomate',0.5],{n:'espinaca',i:[['espinaca',0.5]]},{n:'queso',i:[['queso_m',1]]},{n:'jamón de pavita',i:[['pavita',1]]},{n:'palta',i:[['palta',0.25]]}]},
+ p:['Revuelve el huevo en sartén con unas gotas de aceite y sal, agregando {a}.','Rellena el pan y envuélvelo en una servilleta y papel aluminio.']},
+{id:'sandwich_tostado',n:'Sándwich tostado de queso y {a}',t:'s',m:10,eq:['tosta'],e:4,c:'G',i:[['pan_molde',2],['queso_m',1]],
+ s:{a:[{n:'jamón de pavita',i:[['pavita',1]]},{n:'pollo',i:[['pollo',0.25]]},['tomate',0.5],{n:'espinaca',i:[['espinaca',0.5]]},{n:'choclo',i:[['choclo',0.33]]}]},
+ p:['Arma el sándwich con el queso y {a}.','Tuéstalo en la sandwichera 3–4 minutos.','Deja enfriar antes de envolver para que no sude.']},
+{id:'torrejitas',n:'Torrejitas de {a}',t:'s',m:20,eq:['cocina'],e:4,c:'A',r:2,pu:[3,'torrejitas'],i:[['huevo',2],['harina',0.25]],
+ s:{a:[{n:'choclo',i:[['choclo',1]]},{n:'espinaca',i:[['espinaca',1]]},{n:'zapallito',i:[['zapallito',1]]},{n:'brócoli',i:[['brocoli',0.5]]},{n:'zanahoria',i:[['zanahoria',1]]},{n:'atún',i:[['atun',0.5]]}]},
+ p:['Ralla o pica muy fino {a}.','Mezcla con los huevos batidos, la harina y sal.','Dora cucharadas de mezcla en sartén con poco aceite, 2 minutos por lado.','Escúrrelas en papel absorbente.']},
+{id:'galletas_queso',n:'Galletas de queso con {a}',t:'s',m:30,eq:['horno'],e:4,c:'A',cx:1,na:5,r:4,pu:[3,'galletas'],i:[['harina',1],['queso_m',3],['mantequilla',4],['huevo',1]],
+ s:{a:[{n:'orégano',i:[]},{n:'ajonjolí',i:[['ajonjoli',2]]},{n:'chía',i:[['chia',1]]},{n:'linaza',i:[['linaza',1]]}]},
+ p:['Precalienta el horno a 180 °C.','Mezcla la harina, el queso rallado, la mantequilla fría, el huevo, sal y {a} hasta formar una masa.','Estírala, córtala con moldecitos y hornea 15 minutos.']},
+{id:'croquetas_papa',n:'Croquetas de papa y {a}',t:'s',m:35,eq:['cocina','horno'],e:4,c:'A',na:2,r:2,pu:[3,'croquetas'],i:[['papa',3],['huevo',1]],
+ s:{a:[{n:'atún',i:[['atun',0.5]]},{n:'queso',i:[['queso_m',2]]},{n:'pollo',i:[['pollo',0.5]]},{n:'espinaca',i:[['espinaca',1]]},{n:'zanahoria',i:[['zanahoria',1]]}]},
+ p:['Sancocha las papas y haz un puré.','Mezcla con el huevo, sal y {a} picado.','Forma croquetas y hornéalas a 200 °C por 20 minutos (o dóralas en sartén).']},
+{id:'empanaditas',n:'Empanaditas rápidas de {a}',t:'s',m:20,eq:['horno'],e:4,c:'G',i:[['tortilla',2]],
+ s:{a:[{n:'pollo',i:[['pollo',0.33]]},{n:'queso y choclo',i:[['queso_m',1],['choclo',0.33]]},{n:'espinaca y queso',i:[['espinaca',0.5],['queso_m',1]]},{n:'atún',i:[['atun',0.33]]},{n:'jamón y queso',i:[['pavita',2],['queso_m',1]]}]},
+ p:['Precalienta el horno a 200 °C.','Corta círculos de las tortillas con un plato pequeño.','Rellena con {a}, dobla y sella los bordes con un tenedor.','Pinta con aceite y hornea 10 minutos.']},
+{id:'bolitas_arroz',n:'Bolitas de arroz rellenas de {a}',t:'s',m:15,eq:[],e:4,c:'G',i:[['arroz',1]],
+ s:{a:[{n:'atún',i:[['atun',0.33]]},{n:'pollo',i:[['pollo',0.33]]},{n:'palta',i:[['palta',0.25]]},{n:'queso fresco',i:[['queso',1]]}]},
+ p:['Usa arroz cocido tibio (si está frío, caliéntalo un poco para que se pegue).','Con las manos húmedas y una pizca de sal, forma bolitas con un poco de {a} adentro.','Envuélvelas en papel film.']},
+{id:'guacamole',n:'Guacamole con {a}',t:'s',m:10,eq:[],e:4,c:'G',i:[['palta',0.5],['tomate',0.5],['limon',0.5]],
+ s:{a:[{n:'galletas de soda',i:[['galleta_soda',4]]},{n:'tostadas integrales',i:[['tostada',3]]},{n:'bastones de zanahoria',i:[['zanahoria',1]]},{n:'bastones de pepino',i:[['pepino',0.5]]},
+    {n:'chips de camote',i:[['camote',1]],eq:'horno',m:35,pp:'Hornea el camote en láminas finas con aceite y sal a 190 °C por 25 minutos.'}]},
+ p:['Aplasta la palta con limón y sal.','Agrega el tomate picado sin pepas.','Llévalo en táper bien cerrado (con la pepa de la palta adentro) y {a} aparte.']},
+{id:'huevitos_rellenos',n:'Huevitos rellenos de {a}',t:'s',m:15,eq:['cocina'],e:4,c:'G',i:[['huevo',2]],
+ s:{a:[{n:'palta',i:[['palta',0.25]]},{n:'atún',i:[['atun',0.25]]},{n:'queso fresco',i:[['queso',1]]},{n:'yogurt y mostaza suave',i:[['mostaza',1],['yogurt_g',0.12]]}]},
+ p:['Sancocha los huevos 10 minutos y enfríalos.','Pártelos en mitades y saca las yemas.','Aplasta las yemas con {a} y sal, y rellena las claras.']},
+{id:'brochetas_pollo',n:'Brochetas de pollo con {a} y {b}',t:'s',m:10,eq:[],e:4,c:'G',i:[['pollo',0.5]],sym:1,s:{a:'Z',b:'Z'},
+ p:['Usa pollo cocido (sancochado o a la plancha) cortado en cubos.','Ensarta alternando con {a} y {b}.','Corta la punta del palito para los más chicos.']},
+{id:'ensalada_quinua',n:'Ensalada de quinua con {a} y {b}',t:'s',m:25,eq:['cocina'],e:4,c:'A',na:2,i:[['quinua',0.75],['limon',0.5]],sym:1,s:{a:'W',b:'W'},
+ p:['Lava bien la quinua y cocínala 15 minutos en el doble de agua; déjala enfriar.','Mézclala con {a} y {b} picados.','Aliña con limón, aceite y sal.']},
+{id:'rollitos_lechuga',n:'Rollitos de lechuga con {a}',t:'s',m:10,eq:[],e:6,c:'G',i:[['lechuga',3]],
+ s:{a:[{n:'pollo y zanahoria',i:[['pollo',0.33],['zanahoria',0.5]]},{n:'atún y palta',i:[['atun',0.33],['palta',0.25]]},{n:'pavita y queso',i:[['pavita',2],['queso_m',1]]},{n:'quinua y queso fresco',i:[['quinua',0.5],['queso',1]]}]},
+ p:['Lava y seca bien las hojas de lechuga.','Rellena cada hoja con {a}.','Enróllalas y sujétalas con un palito.']}
+];
+
+/* Grupos usados solo en salados */
+P.X = [{n:'choclo',i:[['choclo',0.25]],eq:'cocina',m:20,pp:'Sancocha el choclo y desgránalo.'},['tomate',0.5],{n:'pepino',i:[['pepino',0.25]]},{n:'palta',i:[['palta',0.25]]},
+       {n:'arvejitas',i:[['arveja',0.25]],eq:'cocina',m:15,pp:'Sancocha las arvejitas 8 minutos.'},{n:'papa',i:[['papa',1]],eq:'cocina',m:25,pp:'Sancocha la papa y córtala en cubos.'}];
+P.Y = [{n:'tomate cherry',i:[['cherry',4]]},{n:'pepino',i:[['pepino',0.33]]},{n:'jamón de pavita',i:[['pavita',2]]},{n:'pimiento',i:[['pimiento',0.33]]},{n:'pollo',i:[['pollo',0.25]]}];
+P.Z = [{n:'tomate cherry',i:[['cherry',4]]},{n:'pepino',i:[['pepino',0.33]]},{n:'piña',i:[['pina',0.33]]},{n:'pimiento',i:[['pimiento',0.33]]},{n:'queso fresco',i:[['queso',1]]},{n:'mango',i:[['mango',0.25]]}];
+P.W = [['tomate',0.5],{n:'pepino',i:[['pepino',0.33]]},{n:'choclo',i:[['choclo',0.33]]},{n:'queso fresco',i:[['queso',1]]},{n:'palta',i:[['palta',0.25]]},
+       {n:'pimiento',i:[['pimiento',0.33]]},{n:'zanahoria rallada',i:[['zanahoria',0.5]]},{n:'atún',i:[['atun',0.25]]},{n:'pollo',i:[['pollo',0.25]]}];
+
+const CONSERVA = {
+  A:{ic:'🌤️',t:'Aguanta a temperatura ambiente',d:'Llega bien hasta el recreo (4–5 horas) en un táper bien cerrado. No necesita gel.'},
+  G:{ic:'🧊',t:'Lleva gel frío',d:'Tiene ingredientes que se malogran con el calor ({lista}). Ponlo en una lonchera térmica con un gel congelado y que se coma en máximo 4 horas. En verano no lo dejes fuera del gel.'},
+  F:{ic:'🍋',t:'Fruta cortada',d:'Rocíala con unas gotas de limón o jugo de naranja para que no se oscurezca y guárdala en táper hermético. Con gel frío llega más fresca, sobre todo en verano.'},
+  T:{ic:'♨️',t:'Va en termo',d:'Llena el termo con agua hirviendo 5 minutos, vacíalo y sirve la comida bien caliente. Se mantiene tibia 4–5 horas.'},
+  B:{ic:'🥤',t:'Bebida fría',d:'Llévala en botella térmica bien fría y que la agite antes de tomar. Debe tomarse en máximo 3–4 horas.'}
+};
+
+const EQUIPOS = [['micro','Microondas','📟'],['horno','Horno','🔥'],['cocina','Cocina / sartén / olla','🍳'],['licua','Licuadora','🌀'],['tosta','Sandwichera','🥪']];
+
+const EDADES = [
+  {id:'4-5',l:'4–5 años',min:4,f:0.6},{id:'6-7',l:'6–7 años',min:6,f:0.75},{id:'8-9',l:'8–9 años',min:8,f:0.9},
+  {id:'10-11',l:'10–11 años',min:10,f:1},{id:'12-14',l:'12–14 años',min:12,f:1.2}
+];
+
+/* =========================================================
+   Pekekit · motor de combinaciones y filtros
+   ========================================================= */
+
+const norm = s => (s||'').toString().toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').trim();
+
+/* Convierte una opción de variante a formato estándar */
+function normOpt(o){
+  if (Array.isArray(o)) { const g = ING[o[0]]; return {n: shortName(o[0]), i:[[o[0],o[1]]], eq:o[2]?[o[2]]:[], m:0, e:0}; }
+  return {n:o.n, i:o.i||[], eq:o.eq?(Array.isArray(o.eq)?o.eq:[o.eq]):[], m:o.m||0, e:o.e||0, pp:o.pp};
+}
+function shortName(id){
+  const map = {platano:'plátano',fresa:'fresas',uva:'uvas',aguaymanto:'aguaymantos',cherry:'tomates cherry',zanahoria:'zanahoria',
+    pimiento:'pimiento',apio:'apio',pepino:'pepino',pasas:'pasas',coco:'coco rallado',mani:'maní',mani_crema:'mantequilla de maní',
+    almendras:'almendras',nueces:'nueces',chia:'chía',linaza:'linaza',ajonjoli:'ajonjolí',kiwicha:'kiwicha pop',avena:'avena',
+    mandarina:'mandarina',granadilla:'granadilla',arandano:'arándanos',papaya:'papaya',pina:'piña',melon:'melón',sandia:'sandía'};
+  return map[id] || ING[id].n;
+}
+
+/* Genera todas las combinaciones de todas las recetas */
+function buildCombos(){
+  const out = [];
+  for (const r of RECETAS){
+    const keys = Object.keys(r.s||{});
+    const lists = keys.map(k => { const v = r.s[k]; return (typeof v === 'string' ? P[v] : v).map(normOpt); });
+    const idx = keys.map(()=>0);
+    const rec = (d, chosen, chosenIdx) => {
+      if (d === keys.length){
+        // sin ingredientes repetidos
+        const ids = [...(r.i||[]).map(x=>x[0])];
+        for (const o of chosen) for (const x of o.i) ids.push(x[0]);
+        if (new Set(ids).size !== ids.length) return;
+        out.push(makeCombo(r, keys, chosen, chosenIdx));
+        return;
+      }
+      lists[d].forEach((o, j) => {
+        // variantes intercambiables: sin permutaciones repetidas
+        if (r.sym && d>0 && typeof r.s[keys[d]]==='string' && r.s[keys[d]]===r.s[keys[d-1]] && j <= chosenIdx[d-1]) return;
+        if (r.sym && d>0 && Array.isArray(r.s[keys[d]]) && r.s[keys[d]]===r.s[keys[d-1]] && j <= chosenIdx[d-1]) return;
+        rec(d+1, [...chosen, o], [...chosenIdx, j]);
+      });
+    };
+    rec(0, [], []);
+  }
+  return out;
+}
+
+function makeCombo(r, keys, chosen, chosenIdx){
+  const opts = {}; keys.forEach((k,i)=>opts[k]=chosen[i]);
+  const fill = s => s.replace(/\{(\w)\}/g, (_,k)=> opts[k] ? opts[k].n : '');
+  let name = fill(r.n); name = name.charAt(0).toUpperCase() + name.slice(1);
+  const ings = [...(r.i||[])];
+  chosen.forEach(o => o.i.forEach(x => ings.push(x)));
+  const eq = new Set(r.eq||[]); chosen.forEach(o => o.eq.forEach(e => eq.add(e)));
+  const m = Math.max(r.m, ...chosen.map(o=>o.m||0));
+  const e = Math.max(r.e, ...chosen.map(o=>o.e||0));
+  const pre = chosen.filter(o=>o.pp).map(o=>o.pp);
+  const steps = [...pre, ...r.p.map(fill)];
+  const ids = ings.map(x=>x[0]);
+  const alg = new Set(); ids.forEach(id => (ING[id].a||[]).forEach(a=>alg.add(a)));
+  const perec = ids.filter(id => ING[id].pe);
+  let c = r.c;
+  if (!r.cx && (c==='A'||c==='F') && perec.length) c = 'G';
+  const sugar = ids.some(id => ING[id].sg);
+  const key = r.id + ':' + chosenIdx.join('-');
+  const text = norm(name + ' ' + steps.join(' ') + ' ' + ids.map(id=>ING[id].n).join(' '));
+  return {key, r, name, ings, ids, eq:[...eq], m, e, steps, alg:[...alg], perec, c, sugar, text};
+}
+
+/* Cantidades */
+const UNIDADES = {unidad:['',''],taza:['taza','tazas'],cda:['cda','cdas'],cdta:['cdta','cdtas'],tajada:['tajada','tajadas'],
+  lata:['lata','latas'],'puñado':['puñado','puñados'],onza:['onza','onzas'],hoja:['hoja','hojas'],rama:['rama','ramas'],trozo:['trozo','trozos']};
+function frac(q){
+  const w = Math.floor(q), r = q - w;
+  const fr = r < 0.125 ? '' : r < 0.29 ? '¼' : r < 0.42 ? '⅓' : r < 0.6 ? '½' : r < 0.71 ? '⅔' : r < 0.875 ? '¾' : null;
+  if (fr === null) return String(w+1);
+  if (w === 0) return fr || '¼';
+  return w + (fr ? ' ' + fr : '');
+}
+function roundQty(id, q){
+  const g = ING[id];
+  if (g.w) return Math.max(g.mn||1, Math.round(q));
+  if (g.u==='cda' || g.u==='cdta') return Math.max(0.5, Math.round(q*2)/2);
+  if (g.u==='unidad' && q >= 3) return Math.round(q);
+  return Math.max(0.25, Math.round(q*4)/4);
+}
+function fmtIng(id, q){
+  const g = ING[id];
+  let u = g.u;
+  if (u==='taza' && q < 0.25){ q = Math.max(1, Math.round(q*16)); u='cda'; }
+  else q = roundQty(id, q);
+  const plural = q > 1;
+  const qs = frac(q);
+  if (u==='unidad') return `${qs} ${plural ? (g.pl || g.n + 's') : g.n}`;
+  const [s,p] = UNIDADES[u];
+  return `${qs} ${plural ? p : s} de ${g.n}`;
+}
+
+/* Nutrición aproximada por porción para la edad */
+function nutri(combo, edad){
+  const r = combo.r;
+  let k=0,p=0,f=0;
+  for (const [id,q] of combo.ings){ const g=ING[id]; k+=g.k*q; p+=g.p*q; f+=g.f*q; }
+  let factor;
+  if (r.r && r.r>1){ const pu = r.pu||[1,'porción']; const puE = Math.max(1, Math.round(pu[0]*edad.f*2)/2); factor = (1/r.r)*(puE/pu[0]); }
+  else factor = edad.f;
+  return {k:Math.round(k*factor/5)*5, p:Math.round(p*factor), f:Math.round(f*factor*10)/10};
+}
+function porcion(combo, edad){
+  const r = combo.r;
+  if (r.r && r.r>1){
+    const pu = r.pu||[1,'porción'];
+    let q = Math.max(pu[0]<1?0.25:1, Math.round(pu[0]*edad.f*(pu[0]<1?4:1))/(pu[0]<1?4:1));
+    const u = q<=1 ? pu[1].replace(/s$/,'') : pu[1];
+    return {batch:true, rinde:r.r, txt:`${frac(q)} ${u}`};
+  }
+  return {batch:false};
+}
+function listaIngredientes(combo, edad){
+  const batch = combo.r.r && combo.r.r>1;
+  return combo.ings.map(([id,q]) => ({id, txt: fmtIng(id, batch ? q : q*edad.f)}));
+}
+
+/* Filtrado */
+function filtrar(combos, f){
+  const edad = EDADES.find(x=>x.id===f.edad) || EDADES[3];
+  const otros = (f.otros||'').split(/[,;\n]/).map(norm).filter(x=>x.length>1);
+  const tieneIngs = f.ings && f.ings.size>0;
+  const full = [], casi = [];
+  for (const c of combos){
+    if (c.e > edad.min) continue;
+    if (f.tipo !== 'x' && c.r.t !== f.tipo) continue;
+    if (f.tiempo !== 'noche' && (c.m > f.tiempo || c.r.on)) continue;
+    if (c.eq.some(e => !f.eq.has(e))) continue;
+    if (c.alg.some(a => f.alg.has(a))) continue;
+    if (otros.length && otros.some(o => c.text.includes(o) || c.ids.some(id => o.includes(norm(shortName(id))) && norm(shortName(id)).length>2))) continue;
+    if (!tieneIngs){ full.push({c, falta:[]}); continue; }
+    const falta = [...new Set(c.ids.filter(id => !f.ings.has(id)))];
+    if (falta.length === 0) full.push({c, falta});
+    else if (falta.length === 1) casi.push({c, falta});
+  }
+  return {full, casi, edad};
+}
+
+/* Elige 3 opciones variadas (recetas base distintas, mezcla de familias) */
+function elegir(lista, excluirRecetas, n=3, seed=Math.random){
+  const arr = lista.slice().map(x => ({x, s: seed() + (x.c.sugar ? 0.15 : 0) - (x.c.r.cx && x.c.r.na ? 0 : 0)}));
+  arr.sort((a,b)=>a.s-b.s);
+  const out = [], usadas = new Set();
+  const parecida = x => out.some(o => x.c.ids.filter(id => o.c.ids.includes(id) && id !== 'limon').length >= 1 && (x.c.ids.includes('palta') && o.c.ids.includes('palta') || x.c.ids.filter(id => o.c.ids.includes(id)).length >= 2));
+  for (const pasada of [true, false]){
+    for (const {x} of arr){
+      if (out.length>=n) break;
+      if (usadas.has(x.c.r.id) || excluirRecetas.has(x.c.r.id)) continue;
+      if (pasada && parecida(x)) continue;
+      usadas.add(x.c.r.id); out.push(x);
+    }
+  }
+  return out;
+}
+
+
+/* =========================================================
+   Pekekit · Los snacks de mi peque — interfaz
+   ========================================================= */
+(function(){
+const $ = s => document.querySelector(s);
+const el = (tag, attrs={}, html='') => { const e=document.createElement(tag); for(const k in attrs){ if(k==='on') for(const ev in attrs.on) e.addEventListener(ev, attrs.on[ev]); else e.setAttribute(k, attrs[k]); } if(html) e.innerHTML=html; return e; };
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem('pekekit_snacks_'+k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem('pekekit_snacks_'+k, JSON.stringify(v)); }catch(e){} }
+};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+const COMBOS = buildCombos();
+const BY_KEY = Object.fromEntries(COMBOS.map(c=>[c.key,c]));
+
+/* ---------- Estado ---------- */
+const saved = store.get('form', {});
+const S = {
+  edad: saved.edad || '6-7',
+  tipo: saved.tipo || 'x',
+  tiempo: saved.tiempo ?? 10,
+  eq: new Set(saved.eq || ['cocina','micro']),
+  ings: new Set(saved.ings || []),
+  alg: new Set(saved.alg || []),
+  otros: saved.otros || '',
+  vistos: new Set(),
+  favs: store.get('favs', []),
+  lista: store.get('lista', [])
+};
+const saveForm = () => store.set('form', {edad:S.edad,tipo:S.tipo,tiempo:S.tiempo,eq:[...S.eq],ings:[...S.ings],alg:[...S.alg],otros:S.otros});
+
+/* ---------- Contadores del header ---------- */
+$('#stat-combos').textContent = COMBOS.length.toLocaleString('es-PE');
+$('#stat-recetas').textContent = RECETAS.length;
+$('#stat-ings').textContent = Object.keys(ING).length;
+
+/* ---------- Chips genéricos ---------- */
+function chipGroup(container, items, isOn, onToggle, cls=''){
+  container.innerHTML = '';
+  items.forEach(([val, label]) => {
+    const b = el('button', {type:'button', class:'chip '+cls+(isOn(val)?' on':''), 'aria-pressed':isOn(val)?'true':'false'}, label);
+    b.addEventListener('click', () => { onToggle(val); chipGroup(container, items, isOn, onToggle, cls); saveForm(); updateCount(); });
+    container.appendChild(b);
+  });
+}
+
+function renderForm(){
+  chipGroup($('#f-edad'), EDADES.map(e=>[e.id, e.l]), v=>S.edad===v, v=>S.edad=v, 'big');
+  chipGroup($('#f-tipo'), [['d','🍓 Dulce'],['s','🧀 Salado'],['x','🎲 Me da igual']], v=>S.tipo===v, v=>S.tipo=v, 'big');
+  chipGroup($('#f-tiempo'), [[5,'⚡ 5 min'],[10,'10 min'],[15,'15 min'],[30,'30 min'],['noche','🌙 La noche anterior']], v=>S.tiempo===v, v=>S.tiempo=v, 'big');
+  chipGroup($('#f-eq'), EQUIPOS.map(([id,l,ic])=>[id, ic+' '+l]), v=>S.eq.has(v), v=>S.eq.has(v)?S.eq.delete(v):S.eq.add(v));
+  chipGroup($('#f-alg'), ALERGENOS.map(([id,l])=>[id,l]), v=>S.alg.has(v), v=>S.alg.has(v)?S.alg.delete(v):S.alg.add(v), 'alg');
+  $('#f-otros').value = S.otros;
+  renderIngs();
+}
+
+/* ---------- Ingredientes ---------- */
+let ingFiltro = '';
+function renderIngs(){
+  const wrap = $('#f-ings'); wrap.innerHTML = '';
+  const q = norm(ingFiltro);
+  CATEGORIAS.forEach(([cat, label]) => {
+    const ids = Object.keys(ING).filter(id => ING[id].c===cat && (!q || norm(ING[id].n).includes(q)));
+    if (!ids.length) return;
+    const n = ids.filter(id=>S.ings.has(id)).length;
+    const box = el('div', {class:'cat'});
+    const head = el('div', {class:'cat-head'}, `<span>${label}</span><span class="cat-n">${n ? n+' ✓' : ''}</span>`);
+    const all = el('button', {type:'button', class:'mini'}, n===ids.length ? 'Quitar todo' : 'Marcar todo');
+    all.addEventListener('click', () => { const on = n!==ids.length; ids.forEach(id => on ? S.ings.add(id) : S.ings.delete(id)); renderIngs(); saveForm(); updateCount(); });
+    head.appendChild(all);
+    box.appendChild(head);
+    const chips = el('div', {class:'chips'});
+    ids.forEach(id => {
+      const g = ING[id];
+      const b = el('button', {type:'button', class:'chip ing'+(S.ings.has(id)?' on':''), 'aria-pressed':S.ings.has(id)?'true':'false'}, `<span class="em">${g.e||'•'}</span>${esc(g.n)}`);
+      b.addEventListener('click', () => { S.ings.has(id)?S.ings.delete(id):S.ings.add(id); renderIngs(); saveForm(); updateCount(); });
+      chips.appendChild(b);
+    });
+    box.appendChild(chips);
+    wrap.appendChild(box);
+  });
+  $('#ing-total').textContent = S.ings.size ? `${S.ings.size} marcados` : 'Ninguno marcado';
+}
+$('#ing-buscar').addEventListener('input', e => { ingFiltro = e.target.value; renderIngs(); });
+$('#ing-limpiar').addEventListener('click', () => { S.ings.clear(); renderIngs(); saveForm(); updateCount(); });
+$('#ing-tipico').addEventListener('click', () => {
+  ['platano','manzana','limon','palta','tomate','zanahoria','papa','camote','choclo','huevo','leche','queso','pan_frances','pan_molde','avena','arroz','galleta_soda','miel','pollo','mandarina'].forEach(id=>S.ings.add(id));
+  renderIngs(); saveForm(); updateCount();
+});
+$('#f-otros').addEventListener('input', e => { S.otros = e.target.value; saveForm(); updateCount(); });
+
+function filtros(){ return {edad:S.edad, tipo:S.tipo, tiempo:S.tiempo, eq:S.eq, alg:S.alg, otros:S.otros, ings:S.ings}; }
+function updateCount(){
+  const r = filtrar(COMBOS, filtros());
+  const n = r.full.length;
+  $('#cta-n').textContent = n ? `${n.toLocaleString('es-PE')} combinaciones posibles` : (r.casi.length ? `${r.casi.length} opciones si consigues 1 ingrediente` : 'Sin opciones: afloja un filtro');
+}
+
+/* ---------- Tarjeta de receta ---------- */
+const COLORES = {d:'var(--coral)', s:'var(--green)'};
+function cardHTML(c, edad, falta){
+  const lista = listaIngredientes(c, edad);
+  const por = porcion(c, edad);
+  const nu = nutri(c, edad);
+  const cons = CONSERVA[c.c];
+  const perecNames = [...new Set(c.perec.map(id=>shortName(id)))].join(', ');
+  const consTxt = cons.d.replace('{lista}', perecNames || 'lácteos, huevo o carnes');
+  const emoji = ING[c.ids.find(id=>ING[id].c==='fru'||ING[id].c==='ver') || c.ids[0]]?.e || '🍱';
+  const tags = [];
+  if (nu.f >= 3) tags.push('Buena fibra');
+  if (nu.p >= 8) tags.push('Buena proteína');
+  if (!c.sugar) tags.push('Sin azúcar añadida'); else tags.push('Con poca miel o chocolate');
+  const ch = edad.min < 6 ? [...new Set(c.ids.filter(id=>ING[id].ch))].map(id=>`<b>${esc(shortName(id))}:</b> ${esc(ING[id].ch)}`) : [];
+  const eqTxt = c.eq.length ? c.eq.map(e => (EQUIPOS.find(x=>x[0]===e)||[])[2]+' '+(EQUIPOS.find(x=>x[0]===e)||[])[1].split(' /')[0]).join(' · ') : '🙌 Sin cocinar';
+  const fav = S.favs.some(f=>f.k===c.key);
+  return `
+  <div class="card-top" style="--tc:${COLORES[c.r.t]}">
+    <div class="card-emoji">${emoji}</div>
+    <div>
+      <div class="card-kind">${c.r.t==='d'?'Dulce':'Salado'} · ⏱ ${c.m >= 60 ? (c.m/60).toString().replace('.',',')+' h' : c.m+' min'}${c.r.on?' + reposo de noche':''}</div>
+      <h3>${esc(c.name)}</h3>
+      <div class="card-eq">${eqTxt}</div>
+    </div>
+  </div>
+  ${falta && falta.length ? `<div class="falta">🛒 Te falta: <b>${falta.map(id=>esc(ING[id].n)).join(', ')}</b> <button class="mini" data-act="faltan">Añadir a la lista</button></div>` : ''}
+  <div class="card-body">
+    <div class="porcion">${por.batch ? `Rinde para <b>${por.rinde} loncheras</b>. Porción para ${edad.l}: <b>${por.txt}</b>` : `Porción para <b>${edad.l}</b>`}</div>
+    <h4>Ingredientes</h4>
+    <ul class="ings">${lista.map(x=>`<li class="${S.ings.size && !S.ings.has(x.id)?'no':''}">${esc(x.txt)}</li>`).join('')}<li class="basic">+ básicos: sal, aceite, canela u orégano según la receta</li></ul>
+    <h4>Preparación</h4>
+    <ol class="pasos">${c.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>
+    ${c.r.tip ? `<p class="tip">💡 ${esc(c.r.tip)}</p>` : ''}
+    ${ch.length ? `<div class="seguro">👶 <b>Corte seguro para ${edad.l}</b><br>${ch.join('<br>')}</div>` : ''}
+    <div class="cons cons-${c.c}">
+      <div class="cons-h">${cons.ic} ${cons.t}</div>
+      <p>${esc(consTxt)}</p>
+      ${c.r.on ? `<p>🌙 Necesita reposar toda la noche en la refri.</p>` : ''}
+      ${c.r.na ? `<p>📅 Puedes prepararlo la noche anterior: dura ${c.r.na} día${c.r.na>1?'s':''} en la refri, en táper cerrado.</p>` : ''}
+    </div>
+    <div class="nutri">
+      <div><b>${nu.k}</b><span>kcal</span></div><div><b>${nu.p} g</b><span>proteína</span></div><div><b>${String(nu.f).replace('.',',')} g</b><span>fibra</span></div>
+    </div>
+    <div class="tags">${tags.map(t=>`<span>${t}</span>`).join('')}</div>
+    <p class="aprox">Valores aproximados por porción.</p>
+  </div>
+  <div class="card-act">
+    <button data-act="fav" class="${fav?'on':''}">${fav?'❤️ Guardada':'🤍 Guardar'}</button>
+    <button data-act="wa">💬 WhatsApp</button>
+    <button data-act="lista">🛒 A la lista</button>
+  </div>`;
+}
+function bindCard(node, c, edad, falta){
+  node.querySelectorAll('[data-act]').forEach(b => b.addEventListener('click', () => {
+    const a = b.dataset.act;
+    if (a==='fav'){
+      const i = S.favs.findIndex(f=>f.k===c.key);
+      if (i>=0) S.favs.splice(i,1); else S.favs.unshift({k:c.key, e:edad.id});
+      store.set('favs', S.favs); renderNav();
+      node.innerHTML = cardHTML(c, edad, falta); bindCard(node, c, edad, falta);
+      if ($('#v-favs').classList.contains('show')) renderFavs();
+    }
+    if (a==='wa') compartir(c, edad);
+    if (a==='lista') {
+      const items = listaIngredientes(c, edad).filter(x => !S.ings.size || !S.ings.has(x.id)).map(x=>x.txt);
+      if (!items.length) { toast('¡Ya tienes todo! 🎉'); return; }
+      addLista(items, c.name); toast(S.ings.size ? 'Lo que te falta, a la lista 🛒' : 'Ingredientes a la lista 🛒');
+    }
+    if (a==='faltan') { addLista((falta||[]).map(id=>ING[id].n), c.name); toast('Añadido a tu lista 🛒'); }
+  }));
+}
+function compartir(c, edad){
+  const t = `🍱 *${c.name}* (para ${edad.l})\n\n*Ingredientes:*\n${listaIngredientes(c,edad).map(x=>'• '+x.txt).join('\n')}\n\n*Preparación:*\n${c.steps.map((s,i)=>(i+1)+'. '+s).join('\n')}\n\n${CONSERVA[c.c].ic} ${CONSERVA[c.c].t}\n\nIdea de *Los snacks de mi peque* · Pekekit`;
+  window.open('https://wa.me/?text='+encodeURIComponent(t), '_blank');
+}
+
+/* ---------- Resultados ---------- */
+function generar(nuevo=true){
+  const f = filtros();
+  const r = filtrar(COMBOS, f);
+  if (nuevo) S.vistos = new Set();
+  let picks = elegir(r.full, S.vistos);
+  if (picks.length < 3 && r.full.length){ S.vistos = new Set(); picks = elegir(r.full, new Set(picks.map(p=>p.c.r.id))).concat(picks).slice(0,3); }
+  if (picks.length < 3){
+    const ya = new Set(picks.map(p=>p.c.r.id));
+    picks = picks.concat(elegir(r.casi, new Set([...ya, ...S.vistos]), 3-picks.length));
+  }
+  picks.forEach(p => S.vistos.add(p.c.r.id));
+  const out = $('#resultados'); out.innerHTML = '';
+  $('#res-wrap').classList.add('show');
+  if (!picks.length){
+    out.innerHTML = `<div class="vacio">😕 Con esos filtros no encontramos opciones.<br>Prueba con más tiempo, marca otro equipo (cocina o microondas) o agrega ingredientes.</div>`;
+  }
+  picks.forEach(p => { const n = el('article', {class:'card'}); n.innerHTML = cardHTML(p.c, r.edad, p.falta); bindCard(n, p.c, r.edad, p.falta); out.appendChild(n); });
+  $('#res-info').textContent = r.full.length
+    ? `${r.full.length.toLocaleString('es-PE')} combinaciones encajan con lo que tienes. Te mostramos 3 distintas.`
+    : (r.casi.length ? 'No hay opciones con todo lo que marcaste; estas solo necesitan 1 ingrediente más.' : '');
+  $('#res-wrap').scrollIntoView({behavior:'smooth', block:'start'});
+}
+$('#btn-ver').addEventListener('click', () => generar(true));
+$('#btn-otras').addEventListener('click', () => generar(false));
+
+/* ---------- Lista de compras ---------- */
+function addLista(items, origen){
+  items.forEach(t => { if (!S.lista.some(x=>x.t===t)) S.lista.push({t, o:origen, ok:false}); });
+  store.set('lista', S.lista); renderNav();
+}
+function renderLista(){
+  const w = $('#lista'); w.innerHTML = '';
+  if (!S.lista.length){ w.innerHTML = '<div class="vacio">Tu lista está vacía. Toca “🛒 A la lista” en cualquier receta.</div>'; return; }
+  S.lista.forEach((x, i) => {
+    const row = el('label', {class:'li'+(x.ok?' ok':'')}, `<input type="checkbox" ${x.ok?'checked':''}><span>${esc(x.t)}<small>${esc(x.o||'')}</small></span><button class="x" aria-label="Quitar">✕</button>`);
+    row.querySelector('input').addEventListener('change', e => { x.ok = e.target.checked; store.set('lista', S.lista); renderLista(); });
+    row.querySelector('.x').addEventListener('click', e => { e.preventDefault(); S.lista.splice(i,1); store.set('lista', S.lista); renderLista(); renderNav(); });
+    w.appendChild(row);
+  });
+}
+$('#lista-wa').addEventListener('click', () => {
+  const t = `🛒 *Lista para la lonchera*\n${S.lista.filter(x=>!x.ok).map(x=>'• '+x.t).join('\n')}\n\nLos snacks de mi peque · Pekekit`;
+  window.open('https://wa.me/?text='+encodeURIComponent(t), '_blank');
+});
+$('#lista-borrar').addEventListener('click', () => { S.lista = S.lista.filter(x=>!x.ok); store.set('lista', S.lista); renderLista(); renderNav(); });
+
+/* ---------- Favoritos ---------- */
+function renderFavs(){
+  const w = $('#favs'); w.innerHTML = '';
+  const favs = S.favs.filter(f => BY_KEY[f.k]);
+  if (!favs.length){ w.innerHTML = '<div class="vacio">Aún no guardas recetas. Toca “🤍 Guardar” en las que le gusten a tu peque.</div>'; return; }
+  favs.forEach(f => {
+    const c = BY_KEY[f.k], edad = EDADES.find(e=>e.id===f.e) || EDADES[1];
+    const d = el('details', {class:'fav'});
+    d.innerHTML = `<summary><span>${c.r.t==='d'?'🍓':'🧀'}</span> ${esc(c.name)} <small>${edad.l}</small></summary>`;
+    const n = el('article', {class:'card'}); n.innerHTML = cardHTML(c, edad, []); bindCard(n, c, edad, []);
+    d.appendChild(n); w.appendChild(d);
+  });
+}
+
+/* ---------- Navegación ---------- */
+function renderNav(){
+  $('#n-favs').textContent = S.favs.length || '';
+  $('#n-lista').textContent = S.lista.filter(x=>!x.ok).length || '';
+}
+document.querySelectorAll('.nav button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('on', x===b));
+  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('show', v.id===b.dataset.v));
+  if (b.dataset.v==='v-favs') renderFavs();
+  if (b.dataset.v==='v-lista') renderLista();
+  window.scrollTo({top:0});
+}));
+
+let tt;
+function toast(msg){ const t=$('#toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(tt); tt=setTimeout(()=>t.classList.remove('show'), 1800); }
+
+renderForm(); renderNav(); updateCount();
+})();
+
+</script>
+</body>
+</html>

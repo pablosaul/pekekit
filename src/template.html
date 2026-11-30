@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Los snacks de mi peque · Pekekit</title>
+<meta name="description" content="Ideas de loncheras saludables y ricas para tu hijo con lo que tienes en casa. Elige edad, dulce o salado, tiempo e ingredientes y recibe 3 alternativas.">
+<meta name="theme-color" content="#FFF6EA">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍱</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFF6EA;--ink:#2A2238;--soft:#6B6377;--line:#F0E1CC;--card:#fff;--coral:#FF6B4A;--coral2:#FFE3DA;--green:#23A26A;--green2:#DDF4E8;--yellow:#FFC533;--yellow2:#FFF1C7;--lila:#7C6CF0;--lila2:#ECE9FF;--blue2:#E3F1FF;
+  --r:18px;--sh:0 2px 0 rgba(42,34,56,.06),0 8px 24px -12px rgba(42,34,56,.18);
+  --fd:'Baloo 2',ui-rounded,'Arial Rounded MT Bold',system-ui,sans-serif;--fb:'Nunito',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--fb);font-size:16px;line-height:1.45;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+/* Header */
+header{padding:18px 0 8px}
+.brand{display:flex;align-items:center;gap:8px;font-family:var(--fd);font-weight:800;font-size:18px;letter-spacing:.2px}
+.brand small{font-family:var(--fb);font-weight:700;font-size:12px;color:var(--soft);background:#fff;border:1px solid var(--line);border-radius:99px;padding:2px 8px}
+.hero{position:relative;margin-top:14px;background:var(--coral);color:#fff;border-radius:26px;padding:22px 20px 20px;overflow:hidden}
+.hero h1{font-family:var(--fd);font-weight:800;font-size:clamp(30px,8.5vw,44px);line-height:1;margin:22px 0 8px;max-width:11ch}
+.hero p{margin:0;font-weight:600;max-width:30ch;opacity:.95}
+.hero .deco{position:absolute;right:-14px;top:-10px;font-size:84px;transform:rotate(14deg);opacity:.95;filter:drop-shadow(0 6px 0 rgba(0,0,0,.08))}
+.hero h1,.hero p{position:relative;z-index:1}
+.stats{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.stats span{background:rgba(255,255,255,.2);border-radius:99px;padding:4px 10px;font-size:13px;font-weight:700}
+/* Steps */
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:14px 0;box-shadow:var(--sh)}
+.step h2{display:flex;align-items:center;gap:10px;font-family:var(--fd);font-size:21px;line-height:1.15;margin:0 0 4px}
+.step h2 .n{flex:0 0 30px;height:30px;border-radius:50%;background:var(--yellow);display:grid;place-items:center;font-size:16px}
+.step .hint{margin:0 0 12px;color:var(--soft);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:8px 13px;font-weight:700;font-size:14px;transition:transform .12s, background .12s}
+.chip:active{transform:scale(.96)}
+.chip.big{padding:11px 16px;font-size:15px}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip.ing.on{background:var(--green);border-color:var(--green)}
+.chip.alg.on{background:var(--coral);border-color:var(--coral)}
+.chip .em{margin-right:5px}
+.tools{display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
+.search{flex:1 1 180px;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--bg)}
+.mini{border:none;background:var(--lila2);color:var(--lila);font-weight:800;font-size:12.5px;border-radius:99px;padding:6px 11px}
+.cat{border-top:1px dashed var(--line);padding:12px 0 4px}
+.cat-head{display:flex;align-items:center;gap:8px;font-weight:800;margin-bottom:8px}
+.cat-head span:first-child{flex:1}
+.cat-n{color:var(--green);font-size:13px}
+.ing-total{font-size:13px;font-weight:800;color:var(--green)}
+.note{background:var(--yellow2);border-radius:12px;padding:10px 12px;font-size:13.5px;margin-top:12px}
+.otros{width:100%;margin-top:12px}
+/* CTA */
+.cta{position:sticky;bottom:calc(70px + env(safe-area-inset-bottom));z-index:5;padding:10px 0 4px;background:linear-gradient(transparent,var(--bg) 35%)}
+.btn{width:100%;border:none;border-radius:18px;padding:15px 18px;background:var(--ink);color:#fff;font-family:var(--fd);font-weight:800;font-size:20px;box-shadow:0 5px 0 #000}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #000}
+.btn small{display:block;font-family:var(--fb);font-weight:700;font-size:12.5px;opacity:.75;margin-top:-2px}
+.btn2{width:100%;border:2px solid var(--ink);border-radius:16px;padding:12px;background:#fff;font-weight:800;font-size:16px;margin:6px 0 18px}
+/* Resultados */
+#res-wrap{display:none;scroll-margin-top:10px}
+#res-wrap.show{display:block}
+.res-h{font-family:var(--fd);font-size:26px;margin:22px 0 2px}
+#res-info{color:var(--soft);font-size:14px;margin:0 0 6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;margin:14px 0;overflow:hidden;box-shadow:var(--sh)}
+.card-top{display:flex;gap:12px;align-items:center;padding:16px;background:var(--tc);color:#fff}
+.card-emoji{flex:0 0 56px;height:56px;border-radius:16px;background:rgba(255,255,255,.95);display:grid;place-items:center;font-size:32px}
+.card-kind{font-size:12.5px;font-weight:800;opacity:.92;text-transform:uppercase;letter-spacing:.4px}
+.card h3{font-family:var(--fd);font-size:22px;line-height:1.1;margin:2px 0 3px}
+.card-eq{font-size:13px;font-weight:700;opacity:.95}
+.falta{background:var(--yellow2);padding:10px 16px;font-size:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.card-body{padding:6px 16px 4px}
+.porcion{background:var(--lila2);border-radius:12px;padding:8px 12px;font-size:14px;margin:10px 0 2px}
+.card h4{font-family:var(--fd);font-size:17px;margin:14px 0 4px}
+.ings{list-style:none;padding:0;margin:0}
+.ings li{padding:5px 0 5px 26px;position:relative;border-bottom:1px solid #F6EEE2;font-size:15px}
+.ings li:before{content:'✓';position:absolute;left:4px;color:var(--green);font-weight:900}
+.ings li.no:before{content:'＋';color:#C68A00}
+.ings li.basic{color:var(--soft);font-size:13px;border:none}
+.ings li.basic:before{content:'·';color:var(--soft)}
+.pasos{padding-left:0;margin:0;list-style:none;counter-reset:p}
+.pasos li{counter-increment:p;position:relative;padding:6px 0 6px 34px;font-size:15px}
+.pasos li:before{content:counter(p);position:absolute;left:0;top:6px;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;font-weight:800;display:grid;place-items:center}
+.tip{background:var(--blue2);border-radius:12px;padding:9px 12px;font-size:14px}
+.seguro{background:var(--coral2);border-radius:12px;padding:10px 12px;font-size:14px;margin:10px 0}
+.cons{border-radius:14px;padding:11px 13px;margin:12px 0;background:var(--green2)}
+.cons-G{background:var(--blue2)}.cons-T{background:var(--coral2)}.cons-F{background:var(--yellow2)}
+.cons-h{font-weight:800}
+.cons p{margin:4px 0 0;font-size:14px}
+.nutri{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.nutri div{background:var(--bg);border-radius:12px;padding:8px;text-align:center}
+.nutri b{display:block;font-family:var(--fd);font-size:20px;line-height:1.1}
+.nutri span{font-size:12px;color:var(--soft);font-weight:700}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tags span{font-size:12.5px;font-weight:800;background:var(--green2);color:#16794D;border-radius:99px;padding:3px 9px}
+.aprox{font-size:12px;color:var(--soft);margin:6px 0 10px}
+.card-act{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.card-act button{border:none;background:#fff;padding:13px 4px;font-weight:800;font-size:14px}
+.card-act button+button{border-left:1px solid var(--line)}
+.card-act button.on{color:var(--coral)}
+.vacio{background:#fff;border:2px dashed var(--line);border-radius:18px;padding:22px;text-align:center;color:var(--soft);font-weight:700;margin:14px 0}
+/* Vistas */
+.view{display:none}.view.show{display:block}
+.vh{font-family:var(--fd);font-size:30px;margin:20px 0 4px}
+.fav{background:#fff;border:1px solid var(--line);border-radius:16px;margin:10px 0;padding:0 12px}
+.fav summary{padding:13px 0;font-weight:800;cursor:pointer;list-style:none;display:flex;gap:8px;align-items:center}
+.fav summary small{margin-left:auto;color:var(--soft);font-weight:700}
+.li{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;margin:8px 0}
+.li input{width:22px;height:22px;accent-color:var(--green)}
+.li span{flex:1;font-weight:700}
+.li small{display:block;font-weight:600;color:var(--soft);font-size:12px}
+.li.ok span{text-decoration:line-through;opacity:.5}
+.li .x{border:none;background:none;font-size:16px;color:var(--soft)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.row2 button{border:2px solid var(--ink);background:#fff;border-radius:14px;padding:11px;font-weight:800}
+.row2 button:first-child{background:var(--green);border-color:var(--green);color:#fff}
+/* Nav inferior */
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:10;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom)}
+.nav div{display:grid;grid-template-columns:repeat(3,1fr);width:100%;max-width:640px}
+.nav button{border:none;background:none;padding:9px 4px 10px;font-weight:800;font-size:12.5px;color:var(--soft);position:relative}
+.nav button b{display:block;font-size:22px;line-height:1.1}
+.nav button.on{color:var(--ink)}
+.nav button.on b{transform:translateY(-1px)}
+.nav i{position:absolute;top:5px;left:calc(50% + 8px);font-style:normal;background:var(--coral);color:#fff;font-size:11px;border-radius:99px;padding:0 6px;min-width:18px}
+.nav i:empty{display:none}
+footer{font-size:12.5px;color:var(--soft);text-align:center;padding:10px 0 30px}
+footer p{margin:6px 0}
+#toast{white-space:nowrap;position:fixed;left:50%;bottom:calc(90px + env(safe-area-inset-bottom));transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:99px;font-weight:800;font-size:14px;opacity:0;transition:.25s;z-index:20;pointer-events:none}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+@media (min-width:700px){.hero{padding:30px 30px 26px}.hero .deco{font-size:120px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="18" width="52" height="38" rx="12" fill="#FF6B4A"/><path d="M22 18v-4a10 10 0 0 1 20 0v4" fill="none" stroke="#2A2238" stroke-width="5" stroke-linecap="round"/><rect x="6" y="30" width="52" height="5" fill="#FFC533"/><circle cx="24" cy="43" r="3" fill="#2A2238"/><circle cx="40" cy="43" r="3" fill="#2A2238"/><path d="M27 49q5 4 10 0" fill="none" stroke="#2A2238" stroke-width="3" stroke-linecap="round"/></svg>
+      Pekekit <small>herramientas para papás y mamás</small>
+    </div>
+  </header>
+</div>
+
+<main class="wrap">
+<section id="v-ideas" class="view show">
+  <div class="hero">
+    <h1>Los snacks de mi peque</h1>
+    <p>Dinos qué tienes en casa y te damos 3 ideas sanas y ricas para su lonchera.</p>
+    <div class="stats"><span><b id="stat-combos"></b> combinaciones</span><span><b id="stat-recetas"></b> recetas base</span><span><b id="stat-ings"></b> ingredientes peruanos</span></div>
+    <div class="deco" aria-hidden="true">🍱</div>
+  </div>
+
+  <div class="step">
+    <h2><span class="n">1</span>¿Cuántos años tiene?</h2>
+    <p class="hint">Ajustamos la porción y los cortes seguros a su edad.</p>
+    <div class="chips" id="f-edad"></div>
+  </div>
+  <div class="step">
+    <h2><span class="n">2</span>¿Dulce o salado?</h2>
+    <div class="chips" id="f-tipo"></div>
+  </div>
+  <div class="step">
+    <h2><span class="n">3</span>¿Cuánto tiempo tienes?</h2>
+    <p class="hint">“La noche anterior” incluye recetas de horno, que reposan o se adelantan.</p>
+    <div class="chips" id="f-tiempo"></div>
+  </div>
+  <div class="step">
+    <h2><span class="n">4</span>¿Dónde lo vas a preparar?</h2>
+    <p class="hint">Marca lo que tienes. Si no marcas nada, solo verás opciones sin cocinar.</p>
+    <div class="chips" id="f-eq"></div>
+  </div>
+  <div class="step">
+    <h2><span class="n">5</span>¿Qué tienes en casa?</h2>
+    <p class="hint">Marca lo que hay en tu cocina. Si no marcas nada, te mostramos de todo y te decimos qué comprar.</p>
+    <div class="tools">
+      <input id="ing-buscar" class="search" type="search" placeholder="Buscar ingrediente…" aria-label="Buscar ingrediente">
+      <button type="button" class="mini" id="ing-tipico">+ Lo típico de casa</button>
+      <button type="button" class="mini" id="ing-limpiar">Limpiar</button>
+      <span class="ing-total" id="ing-total"></span>
+    </div>
+    <div id="f-ings"></div>
+    <div class="note">🧂 Damos por hecho que tienes lo básico: sal, aceite, agua, canela, vainilla, orégano, pimienta y polvo de hornear.</div>
+  </div>
+  <div class="step">
+    <h2><span class="n">6</span>¿Alguna alergia o algo que no come?</h2>
+    <p class="hint">Marca las 20 alergias más comunes y quitamos toda receta que las tenga.</p>
+    <div class="chips" id="f-alg"></div>
+    <input id="f-otros" class="search otros" type="text" placeholder="Otros: ej. durazno, palta, cebolla" aria-label="Otras alergias o ingredientes que no come">
+    <div class="note">⚠️ Si tu peque tiene una alergia diagnosticada, revisa también las etiquetas de cada producto (trazas) y sigue las indicaciones de su pediatra.</div>
+  </div>
+
+  <div class="cta">
+    <button class="btn" id="btn-ver">Ver 3 ideas 🍱<small id="cta-n"></small></button>
+  </div>
+
+  <div id="res-wrap">
+    <h2 class="res-h">Tus 3 ideas de hoy</h2>
+    <p id="res-info"></p>
+    <div id="resultados"></div>
+    <button class="btn2" id="btn-otras">🔄 Dame otras 3</button>
+  </div>
+</section>
+
+<section id="v-favs" class="view">
+  <h2 class="vh">❤️ Sus favoritas</h2>
+  <p class="hint">Las recetas que guardaste, listas para repetir.</p>
+  <div id="favs"></div>
+</section>
+
+<section id="v-lista" class="view">
+  <h2 class="vh">🛒 Lista de compras</h2>
+  <p class="hint">Lo que te falta para las recetas que elegiste.</p>
+  <div class="row2"><button id="lista-wa">💬 Enviar por WhatsApp</button><button id="lista-borrar">Quitar lo comprado</button></div>
+  <div id="lista"></div>
+</section>
+
+<footer>
+  <p><b>Pekekit</b> · Los snacks de mi peque</p>
+  <p>Recetas e información nutricional referenciales. No reemplazan la indicación de un pediatra o nutricionista.</p>
+</footer>
+</main>
+
+<nav class="nav" aria-label="Secciones"><div>
+  <button class="on" data-v="v-ideas"><b>🍱</b>Ideas</button>
+  <button data-v="v-favs"><b>❤️</b>Favoritas<i id="n-favs"></i></button>
+  <button data-v="v-lista"><b>🛒</b>Lista<i id="n-lista"></i></button>
+</div></nav>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/*DATA*/
+/*ENGINE*/
+/*APP*/
+</script>
+</body>
+</html>
