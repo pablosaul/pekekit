@@ -10,8 +10,8 @@ const store = {
 };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
-const COMBOS = buildCombos();
-const BY_KEY = Object.fromEntries(COMBOS.map(c=>[c.key,c]));
+const RECS = prepRecetas();
+const BY_ID = Object.fromEntries(RECS.map(r=>[r.id,r]));
 
 /* ---------- Estado ---------- */
 const saved = store.get('form', {});
@@ -30,7 +30,7 @@ const S = {
 const saveForm = () => store.set('form', {edad:S.edad,tipo:S.tipo,tiempo:S.tiempo,eq:[...S.eq],ings:[...S.ings],alg:[...S.alg],otros:S.otros});
 
 /* ---------- Contadores del header ---------- */
-$('#stat-combos').textContent = COMBOS.length.toLocaleString('es-PE');
+$('#stat-combos').textContent = contarVersiones(RECS).toLocaleString('es-PE');
 $('#stat-recetas').textContent = RECETAS.length;
 $('#stat-ings').textContent = Object.keys(ING).length;
 
@@ -91,9 +91,9 @@ $('#f-otros').addEventListener('input', e => { S.otros = e.target.value; saveFor
 
 function filtros(){ return {edad:S.edad, tipo:S.tipo, tiempo:S.tiempo, eq:S.eq, alg:S.alg, otros:S.otros, ings:S.ings}; }
 function updateCount(){
-  const r = filtrar(COMBOS, filtros());
+  const r = filtrar(RECS, filtros());
   const n = r.full.length;
-  $('#cta-n').textContent = n ? `${n.toLocaleString('es-PE')} combinaciones posibles` : (r.casi.length ? `${r.casi.length} opciones si consigues 1 ingrediente` : 'Sin opciones: afloja un filtro');
+  $('#cta-n').textContent = n ? `${n} recetas posibles con lo que tienes` : (r.casi.length ? `${r.casi.length} recetas si consigues 1 ingrediente` : 'Sin opciones: afloja un filtro');
 }
 
 /* ---------- Tarjeta de receta ---------- */
@@ -103,32 +103,36 @@ function cardHTML(c, edad, falta){
   const por = porcion(c, edad);
   const nu = nutri(c, edad);
   const cons = CONSERVA[c.c];
-  const perecNames = [...new Set(c.perec.map(id=>shortName(id)))].join(', ');
+  const perecNames = c.perec.map(id=>shortName(id)).join(', ');
   const consTxt = cons.d.replace('{lista}', perecNames || 'lácteos, huevo o carnes');
-  const emoji = ING[c.ids.find(id=>ING[id].c==='fru'||ING[id].c==='ver') || c.ids[0]]?.e || '🍱';
+  const emoji = ING[c.ids.find(id=>['fru','ver'].includes(ING[id].c)) || c.ids[0]]?.e || '🍱';
   const tags = [];
   if (nu.f >= 3) tags.push('Buena fibra');
   if (nu.p >= 8) tags.push('Buena proteína');
-  if (!c.sugar) tags.push('Sin azúcar añadida'); else tags.push('Con poca miel o chocolate');
+  tags.push(c.sugar ? 'Con poca miel o chocolate' : 'Sin azúcar añadida');
+  if (S.ings.size && c.usados) tags.unshift(`Usa ${c.usados} de tus ingredientes`);
   const ch = edad.min < 6 ? [...new Set(c.ids.filter(id=>ING[id].ch))].map(id=>`<b>${esc(shortName(id))}:</b> ${esc(ING[id].ch)}`) : [];
-  const eqTxt = c.eq.length ? c.eq.map(e => (EQUIPOS.find(x=>x[0]===e)||[])[2]+' '+(EQUIPOS.find(x=>x[0]===e)||[])[1].split(' /')[0]).join(' · ') : '🙌 Sin cocinar';
+  const eqTxt = c.r.eq.length ? c.r.eq.map(e => { const q = EQUIPOS.find(x=>x[0]===e)||[]; return q[2]+' '+String(q[1]).split(' /')[0]; }).join(' · ') : '🙌 Sin cocinar';
   const fav = S.favs.some(f=>f.k===c.key);
+  const tiempo = c.r.m >= 60 ? (c.r.m/60).toString().replace('.',',')+' h' : c.r.m+' min';
   return `
-  <div class="card-top" style="--tc:${COLORES[c.r.t]}">
+  <div class="card-top" style="--tc:${c.r.t==='d'?'var(--coral)':'var(--green)'}">
     <div class="card-emoji">${emoji}</div>
     <div>
-      <div class="card-kind">${c.r.t==='d'?'Dulce':'Salado'} · ⏱ ${c.m >= 60 ? (c.m/60).toString().replace('.',',')+' h' : c.m+' min'}${c.r.on?' + reposo de noche':''}</div>
+      <div class="card-kind">${c.r.t==='d'?'Dulce':'Salado'} · ⏱ ${tiempo}${c.r.on?' + reposo de noche':''}</div>
       <h3>${esc(c.name)}</h3>
       <div class="card-eq">${eqTxt}</div>
     </div>
   </div>
+  <p class="hook">${esc(c.d)}</p>
   ${falta && falta.length ? `<div class="falta">🛒 Te falta: <b>${falta.map(id=>esc(ING[id].n)).join(', ')}</b> <button class="mini" data-act="faltan">Añadir a la lista</button></div>` : ''}
   <div class="card-body">
     <div class="porcion">${por.batch ? `Rinde para <b>${por.rinde} loncheras</b>. Porción para ${edad.l}: <b>${por.txt}</b>` : `Porción para <b>${edad.l}</b>`}</div>
     <h4>Ingredientes</h4>
-    <ul class="ings">${lista.map(x=>`<li class="${S.ings.size && !S.ings.has(x.id)?'no':''}">${esc(x.txt)}</li>`).join('')}<li class="basic">+ básicos: sal, aceite, canela u orégano según la receta</li></ul>
+    <ul class="ings">${lista.map(x=>`<li class="${S.ings.size && !S.ings.has(x.id)?'no':''}">${esc(x.txt)}${x.o?' <em>(opcional)</em>':''}${x.otras.length?`<small>o también: ${x.otras.map(id=>esc(shortName(id))).join(', ')}</small>`:''}</li>`).join('')}<li class="basic">+ básicos: sal, aceite, canela u orégano según la receta</li></ul>
     <h4>Preparación</h4>
     <ol class="pasos">${c.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>
+    ${c.pres ? `<div class="pres">🎨 <b>Para que se lo coma:</b> ${esc(c.pres)}</div>` : ''}
     ${c.r.tip ? `<p class="tip">💡 ${esc(c.r.tip)}</p>` : ''}
     ${ch.length ? `<div class="seguro">👶 <b>Corte seguro para ${edad.l}</b><br>${ch.join('<br>')}</div>` : ''}
     <div class="cons cons-${c.c}">
@@ -169,31 +173,28 @@ function bindCard(node, c, edad, falta){
   }));
 }
 function compartir(c, edad){
-  const t = `🍱 *${c.name}* (para ${edad.l})\n\n*Ingredientes:*\n${listaIngredientes(c,edad).map(x=>'• '+x.txt).join('\n')}\n\n*Preparación:*\n${c.steps.map((s,i)=>(i+1)+'. '+s).join('\n')}\n\n${CONSERVA[c.c].ic} ${CONSERVA[c.c].t}\n\nIdea de *Los snacks de mi peque* · Pekekit, una herramienta de Pablo Saul\npablosaul.github.io/pekekit`;
+  const t = `🍱 *${c.name}* (para ${edad.l})\n_${c.d}_\n\n*Ingredientes:*\n${listaIngredientes(c,edad).map(x=>'• '+x.txt).join('\n')}\n\n*Preparación:*\n${c.steps.map((s,i)=>(i+1)+'. '+s).join('\n')}${c.pres?'\n\n🎨 '+c.pres:''}\n\n${CONSERVA[c.c].ic} ${CONSERVA[c.c].t}\n\nIdea de *Los snacks de mi peque* · Pekekit, una herramienta de Pablo Saul\npablosaul.github.io/pekekit`;
   window.open('https://wa.me/?text='+encodeURIComponent(t), '_blank');
 }
 
 /* ---------- Resultados ---------- */
 function generar(nuevo=true){
-  const f = filtros();
-  const r = filtrar(COMBOS, f);
+  const r = filtrar(RECS, filtros());
   if (nuevo) S.vistos = new Set();
   let picks = elegir(r.full, S.vistos);
-  if (picks.length < 3 && r.full.length){ S.vistos = new Set(); picks = elegir(r.full, new Set(picks.map(p=>p.c.r.id))).concat(picks).slice(0,3); }
-  if (picks.length < 3){
-    const ya = new Set(picks.map(p=>p.c.r.id));
-    picks = picks.concat(elegir(r.casi, new Set([...ya, ...S.vistos]), 3-picks.length));
-  }
-  picks.forEach(p => S.vistos.add(p.c.r.id));
+  if (picks.length < 3 && r.full.length > picks.length){ const ya = new Set(picks.map(p=>p.r.id)); S.vistos = new Set(); picks = picks.concat(elegir(r.full, ya, 3-picks.length)); }
+  if (picks.length < 3){ const ya = new Set([...picks.map(p=>p.r.id), ...S.vistos]); picks = picks.concat(elegir(r.casi, ya, 3-picks.length)); }
+  picks.forEach(p => S.vistos.add(p.r.id));
   const out = $('#resultados'); out.innerHTML = '';
   $('#res-wrap').classList.add('show');
-  if (!picks.length){
-    out.innerHTML = `<div class="vacio">😕 Con esos filtros no encontramos opciones.<br>Prueba con más tiempo, marca otro equipo (cocina o microondas) o agrega ingredientes.</div>`;
-  }
-  picks.forEach(p => { const n = el('article', {class:'card'}); n.innerHTML = cardHTML(p.c, r.edad, p.falta); bindCard(n, p.c, r.edad, p.falta); out.appendChild(n); });
-  $('#res-info').textContent = r.full.length
-    ? `${r.full.length.toLocaleString('es-PE')} combinaciones encajan con lo que tienes. Te mostramos 3 distintas.`
-    : (r.casi.length ? 'No hay opciones con todo lo que marcaste; estas solo necesitan 1 ingrediente más.' : '');
+  if (!picks.length) out.innerHTML = `<div class="vacio">😕 Con esos filtros no encontramos opciones.<br>Prueba con más tiempo, marca otro equipo (cocina o microondas) o agrega ingredientes.</div>`;
+  picks.forEach(p => { const n = el('article', {class:'card'}); n.innerHTML = cardHTML(p, r.edad, p.falta); bindCard(n, p, r.edad, p.falta); out.appendChild(n); });
+  const nf = r.full.length;
+  $('#res-info').textContent = nf >= 3
+    ? `${nf} recetas encajan con lo que tienes. Primero van las que aprovechan más tus ingredientes.`
+    : nf > 0
+      ? `${nf === 1 ? 'Solo 1 receta encaja' : 'Solo '+nf+' recetas encajan'} con todo lo que tienes; las demás necesitan 1 ingrediente más.`
+      : (r.casi.length ? 'No hay recetas con todo lo que marcaste; estas solo necesitan 1 ingrediente más.' : '');
   $('#res-wrap').scrollIntoView({behavior:'smooth', block:'start'});
 }
 $('#btn-ver').addEventListener('click', () => generar(true));
@@ -223,13 +224,15 @@ $('#lista-borrar').addEventListener('click', () => { S.lista = S.lista.filter(x=
 /* ---------- Favoritos ---------- */
 function renderFavs(){
   const w = $('#favs'); w.innerHTML = '';
-  const favs = S.favs.filter(f => BY_KEY[f.k]);
+  const favs = S.favs.filter(f => BY_ID[f.k]);
   if (!favs.length){ w.innerHTML = '<div class="vacio">Aún no guardas recetas. Toca “🤍 Guardar” en las que le gusten a tu peque.</div>'; return; }
   favs.forEach(f => {
-    const c = BY_KEY[f.k], edad = EDADES.find(e=>e.id===f.e) || EDADES[1];
+    const edad = EDADES.find(e=>e.id===f.e) || EDADES[1];
+    const base = {alg:new Set(), otros:'', ings:new Set()};
+    const c = resolver(BY_ID[f.k], prepFiltro(Object.assign({}, filtros()))) || resolver(BY_ID[f.k], prepFiltro(base));
     const d = el('details', {class:'fav'});
     d.innerHTML = `<summary><span>${c.r.t==='d'?'🍓':'🧀'}</span> ${esc(c.name)} <small>${edad.l}</small></summary>`;
-    const n = el('article', {class:'card'}); n.innerHTML = cardHTML(c, edad, []); bindCard(n, c, edad, []);
+    const n = el('article', {class:'card'}); n.innerHTML = cardHTML(c, edad, c.falta); bindCard(n, c, edad, c.falta);
     d.appendChild(n); w.appendChild(d);
   });
 }
